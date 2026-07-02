@@ -44,7 +44,7 @@ The **Automated Hotel Booking System** is engineered to replace fragmented manua
 
 ---
 
-Prerequisites
+## Prerequisites
 
 .NET 8.0 SDK
 SQL Server LocalDB or a full SQL Server instance.
