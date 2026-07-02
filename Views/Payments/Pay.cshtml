@@ -1,0 +1,85 @@
+@model HotelBooking_2.Models.PaymentProcessingViewModel
+
+@{
+    ViewData["Title"] = "Онлайн Оплата";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow border-0">
+                <div class="card-header bg-success text-white text-center py-3">
+                    <h4 class="mb-0"><i class="bi bi-credit-card"></i> Оплата Бронювання</h4>
+                </div>
+                <div class="card-body p-4">
+                    <div class="text-center mb-4">
+                        <h5 class="text-muted">До сплати:</h5>
+                        <h2 class="text-success fw-bold">@Model.Amount.ToString("N2") ?</h2>
+                    </div>
+
+                    <form asp-action="Pay" method="post">
+                        <input type="hidden" asp-for="BookingId" />
+                        <input type="hidden" asp-for="Amount" />
+
+                        <div class="mb-3">
+                            <label asp-for="CardNumber" class="form-label fw-bold">Номер картки</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light"><i class="bi bi-credit-card-2-front"></i></span>
+                                <input asp-for="CardNumber" class="form-control" placeholder="0000 0000 0000 0000" />
+                            </div>
+                            <span asp-validation-for="CardNumber" class="text-danger small"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="CardHolder" class="form-label fw-bold">Власник картки</label>
+                            <input asp-for="CardHolder" class="form-control" placeholder="IVAN IVANOV" />
+                            <span asp-validation-for="CardHolder" class="text-danger small"></span>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-6 mb-3">
+                                <label asp-for="ExpiryDate" class="form-label fw-bold">Термін дії</label>
+                                <input asp-for="ExpiryDate" class="form-control" placeholder="MM/YY" />
+                                <span asp-validation-for="ExpiryDate" class="text-danger small"></span>
+                            </div>
+                            <div class="col-6 mb-3">
+                                <label asp-for="CVV" class="form-label fw-bold">CVV</label>
+                                <input asp-for="CVV" class="form-control" type="password" placeholder="123" />
+                                <span asp-validation-for="CVV" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <div class="d-grid mt-4">
+                            <button type="submit" class="btn btn-success btn-lg fw-bold shadow-sm">
+                                Сплатити @Model.Amount.ToString("N2") ?
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                
+                <hr class="my-4">
+                <div class="text-center">
+                    <p class="text-muted small">Передумали?</p>
+                    <form asp-controller="Bookings" asp-action="Cancel" method="post">
+                        <input type="hidden" name="id" value="@Model.BookingId" />
+                        <button type="submit" class="btn btn-outline-danger w-100" onclick="return confirm('Ви впевнені, що хочете скасувати це бронювання?');">
+                            <i class="bi bi-x-circle"></i> Скасувати бронювання
+                        </button>
+                    </form>
+                </div>
+
+                <div class="card-footer text-center bg-light">
+                    <a asp-controller="Bookings" asp-action="Details" asp-route-id="@Model.BookingId" class="text-decoration-none text-muted">
+                        <i class="bi bi-arrow-left"></i> Повернутися назад
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

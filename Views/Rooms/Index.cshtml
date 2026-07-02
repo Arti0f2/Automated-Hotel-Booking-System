@@ -1,0 +1,100 @@
+
+@using Microsoft.AspNetCore.Identity
+@using HotelBooking_2.Models
+@model IEnumerable<HotelBooking_2.Models.Room>
+
+@inject SignInManager<ApplicationUser> SignInManager
+@inject UserManager<ApplicationUser> UserManager
+
+@{
+    ViewData["Title"] = "Управління Кімнатами";
+}
+
+<div class="container mt-4">
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            <i class="bi bi-exclamation-triangle-fill me-2"></i> @TempData["Error"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    <h1 class="text-primary mb-3">Доступні Кімнати</h1>
+    <hr />
+
+    @if (SignInManager.IsSignedIn(User) && User.IsInRole("Admin"))
+    {
+        <p class="mb-4">
+            <a asp-action="Create" class="btn btn-success me-2">
+                <i class="bi bi-plus-circle-fill"></i> Створити нову кімнату
+            </a>
+            <a asp-action="QueryResults" class="btn btn-warning">
+                <i class="bi bi-gear-fill"></i> Звіти (ЛР)
+            </a>
+        </p>
+    }
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        @foreach (var item in Model)
+        {
+            
+            bool isBookedByUser = ViewBag.UserBookedRoomIds != null &&
+            ((List<int>)ViewBag.UserBookedRoomIds).Contains(item.Id);
+
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-header bg-transparent border-0 pt-3">
+                        
+                        <span class="badge @(item.IsAvailable ? "bg-success" : "bg-danger") float-end">
+                            @(item.IsAvailable ? "Вільна" : "Зайнята")
+                        </span>
+                        <h5 class="card-title mb-0">№ @item.RoomNumber <small class="text-muted">(@item.Type)</small></h5>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-text text-primary fw-bold">@item.PricePerNight.ToString("C") <small class="text-muted fs-6">/ ніч</small></h3>
+                        <p class="card-text text-muted mb-1"><i class="bi bi-building"></i> @item.Hotel.Name</p>
+                        <p class="card-text text-muted"><i class="bi bi-people-fill"></i> Місткість: @item.Capacity чол.</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 pb-3">
+                        <div class="d-grid gap-2">
+
+                            
+                            @if (SignInManager.IsSignedIn(User) && !User.IsInRole("Admin"))
+                            {
+                                if (isBookedByUser)
+                                {
+                                    
+                                    <button class="btn btn-secondary" disabled>
+                                        <i class="bi bi-check-circle-fill"></i> Ви забронювали
+                                    </button>
+                                }
+                                else if (item.IsAvailable)
+                                {
+                                    
+                                    <a asp-action="Book" asp-route-id="@item.Id" class="btn btn-success">
+                                        <i class="bi bi-calendar-check"></i> Забронювати
+                                    </a>
+                                }
+                                else
+                                {
+                                    
+                                    <button class="btn btn-outline-danger" disabled>Зайнята</button>
+                                }
+                            }
+
+                            <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-outline-secondary">Деталі</a>
+
+                            @if (SignInManager.IsSignedIn(User) && User.IsInRole("Admin"))
+                            {
+                                <div class="btn-group" role="group">
+                                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-outline-info">Ред.</a>
+                                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-outline-danger">Вид.</a>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

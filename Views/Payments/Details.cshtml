@@ -1,0 +1,47 @@
+﻿@using Microsoft.AspNetCore.Identity
+@using HotelBooking_2.Models
+@model HotelBooking_2.Models.Payment
+
+@inject SignInManager<ApplicationUser> SignInManager
+@inject UserManager<ApplicationUser> UserManager
+
+@{
+    ViewData["Title"] = "Деталі Оплати";
+}
+
+<h1>Деталі Оплати</h1>
+<hr />
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <h4 class="text-info">Оплата від @Model.PaymentDate.ToShortDateString()</h4>
+        <dl class="row mt-3">
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Booking)</dt>
+            <dd class="col-sm-9">
+                @Html.DisplayFor(model => model.Booking.BookingId)
+            </dd>
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Amount)</dt>
+            <dd class="col-sm-9">@Model.Amount.ToString("N2") ₴</dd>
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Method)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Method)</dd>
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.PaymentDate)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.PaymentDate)</dd>
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.IsSuccessful)</dt>
+            <dd class="col-sm-9">
+                <span class="badge @(Model.IsSuccessful ? "bg-success" : "bg-danger")">
+                    @(Model.IsSuccessful ? "Так" : "Ні")
+                </span>
+            </dd>
+        </dl>
+    </div>
+</div>
+
+<div class="mt-4">
+    @if (SignInManager.IsSignedIn(User) && User.IsInRole("Admin"))
+    {
+        <a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-info text-white">Редагувати</a>
+        <span>|</span>
+    }
+    <a asp-action="Index" class="btn btn-secondary">Назад до списку</a>
+</div>
+```

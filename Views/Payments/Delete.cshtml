@@ -1,0 +1,48 @@
+﻿@model HotelBooking_2.Models.Payment
+
+@{
+    ViewData["Title"] = "Видалення Оплати";
+}
+
+<h1>Видалення Оплати</h1>
+
+<h3>Ви впевнені, що хочете видалити цю оплату?</h3>
+<p class="text-danger">Увага: Видалення оплати зробить бронювання @Model.Booking.BookingId неоплаченим (PaymentId = NULL).</p>
+<hr />
+<div>
+    <h4>Оплата ID: @Model.Id</h4>
+    <dl class="row">
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Booking)
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Booking.BookingId)
+        </dd>
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Amount)
+        </dt>
+        <dd class="col-sm-9">
+            @Model.Amount.ToString("N2") ₴
+        </dd>
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Method)
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Method)
+        </dd>
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.IsSuccessful)
+        </dt>
+        <dd class="col-sm-9">
+            @(Model.IsSuccessful ? "Так" : "Ні")
+        </dd>
+    </dl>
+
+    <form asp-action="Delete">
+        <input type="hidden" asp-for="Id" />
+        <input type="submit" value="Видалити" class="btn btn-danger" />
+        <a asp-action="Index" class="btn btn-secondary">Назад до списку</a>
+    </form>
+
+
+</div>

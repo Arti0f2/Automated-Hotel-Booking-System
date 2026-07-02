@@ -1,0 +1,50 @@
+@using Microsoft.AspNetCore.Identity
+@using HotelBooking_2.Models
+@model HotelBooking_2.Models.Room
+
+@inject SignInManager<ApplicationUser> SignInManager
+@inject UserManager<ApplicationUser> UserManager
+
+@{
+    ViewData["Title"] = "Деталі Кімнати";
+}
+
+<h1>Деталі Кімнати</h1>
+<hr />
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.RoomNumber)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.RoomNumber)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Type)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Type)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.PricePerNight)</dt>
+            <dd class="col-sm-9">@Model.PricePerNight.ToString("C")</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Capacity)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Capacity)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.IsAvailable)</dt>
+            <dd class="col-sm-9">
+                <span class="badge @(Model.IsAvailable ? "bg-success" : "bg-danger")">
+                    @(Model.IsAvailable ? "Так" : "Ні")
+                </span>
+            </dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Hotel)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Hotel.Name)</dd>
+        </dl>
+    </div>
+</div>
+
+<div class="mt-4">
+    @if (SignInManager.IsSignedIn(User) && User.IsInRole("Admin"))
+    {
+        <a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-info text-white">Редагувати</a>
+        <span>|</span>
+    }
+    <a asp-action="Index" class="btn btn-secondary">Назад до списку</a>
+</div>

@@ -1,0 +1,63 @@
+@model HotelBooking_2.Models.Payment
+
+@{
+    ViewData["Title"] = "Створити Оплату";
+}
+
+<h1>Створити Оплату</h1>
+<hr />
+
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group mb-3">
+                <label asp-for="BookingId" class="control-label"></label>
+                <!-- ViewBag.BookingId містить лише бронювання, які ще не мають оплати -->
+                <select asp-for="BookingId" class="form-control" asp-items="ViewBag.BookingId"></select>
+                <span asp-validation-for="BookingId" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Amount" class="control-label"></label>
+                <input asp-for="Amount" class="form-control" />
+                <span asp-validation-for="Amount" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Method" class="control-label"></label>
+                <select asp-for="Method" class="form-control">
+                    <option value="Card">Card</option>
+                    <option value="Cash">Cash</option>
+                </select>
+                <span asp-validation-for="Method" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="PaymentDate" class="control-label"></label>
+                <input asp-for="PaymentDate" class="form-control" />
+                <span asp-validation-for="PaymentDate" class="text-danger"></span>
+            </div>
+
+            <div class="form-group form-check mb-3">
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="IsSuccessful" /> @Html.DisplayNameFor(model => model.IsSuccessful)
+                </label>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Створити" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary">Назад до списку</a>
+            </div>
+        </form>
+    </div>
+
+
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

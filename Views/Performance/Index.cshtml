@@ -1,0 +1,187 @@
+@using HotelBooking_2.Controllers
+@{
+    ViewData["Title"] = "Аналіз Продуктивності (ЛР 6)";
+    var results = ViewBag.Results as List<TestResultViewModel>;
+    int guestCount = ViewBag.GuestCount != null ? (int)ViewBag.GuestCount : 0;
+}
+
+<div class="container mt-4">
+    <h1 class="text-primary mb-4">Аналіз Продуктивності (ЛР 6)</h1>
+
+   
+    <div class="card mb-4 shadow-sm bg-light">
+        <div class="card-header bg-secondary text-white">
+            <i class="bi bi-database-gear"></i> Керування даними
+        </div>
+        <div class="card-body d-flex justify-content-between align-items-center">
+            <div>
+                <h5 class="card-title">Записів у базі: <span class="badge bg-dark">@guestCount</span></h5>
+                <p class="card-text text-muted small mb-0">
+                    п.2 (малий обсяг): < 100 записів.<br />
+                    п.3-4 (великий обсяг): 100,000+ записів.
+                </p>
+            </div>
+            <div class="btn-group">
+                <form asp-action="GenerateData" method="post" class="me-2">
+                    <button type="submit" class="btn btn-success" @(guestCount >= 100000 ? "disabled" : "")>
+                        <i class="bi bi-plus-lg"></i> Додати 100,000
+                    </button>
+                </form>
+                <form asp-action="ClearData" method="post">
+                    <button type="submit" class="btn btn-danger">
+                        <i class="bi bi-trash"></i> Очистити (до 30)
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="text-center mb-5">
+        <form asp-action="RunTests" method="post">
+            <button type="submit" class="btn btn-primary btn-lg px-5 shadow rounded-pill">
+                <i class="bi bi-speedometer2"></i> Запустити Всі Тести
+            </button>
+        </form>
+        <p class="text-muted mt-2 small">Запит: `Name.Contains("a") && Phone.Contains("1")`</p>
+    </div>
+
+    @if (results != null && results.Any())
+    {
+        
+        var seqResult = results.FirstOrDefault(r => r.Method.Contains("Послідовний"));
+        long seqTime = seqResult?.Time ?? 1;
+        if (seqTime == 0) seqTime = 1; 
+        var maxTime = results.Max(r => r.Time);
+        
+        <div class="row g-4">
+            
+            
+            <div class="col-md-6">
+                <div class="card h-100 border-primary shadow-sm">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0">Завдання 1: Базове виконання</h5>
+                    </div>
+                    <div class="card-body">
+                        <p>Порівняння базового послідовного та стандартного паралельного підходу:</p>
+                        <ul class="list-group">
+                            @foreach (var res in results.Take(2)) 
+                            {
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    @res.Method
+                                    <span class="badge bg-primary rounded-pill">@res.TimeMs.ToString("F2") мс</span>
+                                </li>
+                            }
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6">
+                <div class="card h-100 border-info shadow-sm">
+                    <div class="card-header bg-info text-white">
+                        <h5 class="mb-0">Завдання 2: Аналіз (Малий обсяг)</h5>
+                    </div>
+                    <div class="card-body">
+                        @if (guestCount <= 50)
+                        {
+                            <div class="d-flex align-items-center mb-2 text-success">
+                                <i class="bi bi-check-circle-fill fs-4 me-2"></i>
+                                <strong>Умови виконано (@guestCount записів)</strong>
+                            </div>
+                            <div class="alert alert-secondary py-2 small">
+                                На малих обсягах багатопоточність часто працює повільніше через накладні витрати (overhead) на створення потоків.
+                            </div>
+                        }
+                        else
+                        {
+                            <p class="card-text text-muted small mb-0">
+                                п.2 (малий обсяг): &lt; 100 записів.<br />
+                                п.3-4 (великий обсяг): 100,000+ записів.
+                            </p>
+                        }
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-12">
+                <div class="card border-warning shadow-sm">
+                    <div class="card-header bg-warning text-dark">
+                        <h5 class="mb-0">Завдання 3-4: Ефективність на великих даних</h5>
+                    </div>
+                    <div class="card-body d-flex align-items-center justify-content-between">
+                        <div>
+                            <p class="mb-0">Аналіз прискорення (Speedup) на <strong>@guestCount</strong> записах.</p>
+                        </div>
+                        @if (guestCount > 1000)
+                        {
+                            var parResult = results.FirstOrDefault(r => r.Method.Contains("PLINQ Default"));
+                            long parTime = parResult?.Time ?? 1;
+                            if (parTime == 0) parTime = 1;
+                            double speedup = (double)seqTime / parTime;
+                            
+                            <h3 class="text-success mb-0">Прискорення: x @speedup.ToString("F2")</h3>
+                        }
+                        else
+                        {
+                             <span class="text-muted">Додайте більше даних для результату.</span>
+                        }
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-12">
+                <div class="card border-dark shadow">
+                    <div class="card-header bg-dark text-white">
+                        <h5 class="mb-0"><i class="bi bi-cpu"></i> Завдання 5: Порівняння технологій розпаралелювання</h5>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text">Детальний звіт по всім реалізованим методам (ядра, потоки, пули):</p>
+                        
+                        <div class="table-responsive">
+                            <table class="table table-sm table-hover align-middle">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th style="width: 30%">Технологія / Метод</th>
+                                        <th style="width: 15%">Час (тік)</th>
+                                        <th style="width: 15%">Час (мс)</th>
+                                        <th style="width: 40%">Візуалізація часу</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var res in results)
+                                    {
+                                        
+                                        int width = maxTime > 0 ? (int)((double)res.Time / maxTime * 100) : 0;
+                                        
+                                        string colorClass = res.Time == results.Min(r => r.Time) ? "bg-success" : "bg-primary";
+                                        if (res.Time == maxTime) colorClass = "bg-secondary";
+
+                                        <tr>
+                                            <td class="fw-bold">@res.Method</td>
+                                            <td class="text-muted font-monospace">@res.Time</td>
+                                            <td class="fw-bold">@res.TimeMs.ToString("F4")</td>
+                                            <td>
+                                                <div class="progress" style="height: 20px;">
+                                                    <div class="progress-bar @colorClass" role="progressbar" style="width: @width%;" 
+                                                         aria-valuenow="@width" aria-valuemin="0" aria-valuemax="100">
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                        
+                      
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    }
+</div>

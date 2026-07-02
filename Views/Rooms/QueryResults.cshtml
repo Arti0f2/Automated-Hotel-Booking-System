@@ -1,0 +1,295 @@
+﻿@* @using HotelBooking_2.Models *@
+
+@* @{ *@
+@*     ViewData["Title"] = "Результати SQL/LINQ Запитів"; *@
+@*     var availableDoubles = ViewBag.AvailableDoubles as List<Room>; *@
+@*     var lastGuest = ViewBag.LastGuestAdded as Guest; *@
+@*     var updatedUser = ViewBag.UpdatedUser as User; *@
+@*     var activeBookings = ViewBag.ActiveBookings as List<object>; *@
+@* } *@
+
+@* <h2 class="display-4 text-center mb-5 text-primary">Результати SQL/LINQ Запитів</h2> *@
+
+@* <div class="row"> *@
+
+@*     <!-- ЗАПИТ 1: ФІЛЬТРАЦІЯ --> *@
+@*     <div class="col-lg-6 mb-4"> *@
+@*         <div class="card shadow-lg h-100 border-success"> *@
+@*             <div class="card-header bg-success text-white"> *@
+@*                 <h5 class="mb-0">1. Відбір даних за умовою (Фільтрація)</h5> *@
+@*             </div> *@
+@*             <div class="card-body"> *@
+@*                 <p><strong>Умова:</strong> Знайти всі доступні кімнати типу "Double".</p> *@
+@*                 @if (availableDoubles.Any()) *@
+@*                 { *@
+@*                     <ul class="list-group list-group-flush"> *@
+@*                         @foreach (var room in availableDoubles) *@
+@*                         { *@
+@*                             <li class="list-group-item">Кімната №: <strong>@room.RoomNumber</strong> (Ціна: @room.PricePerNight ₴)</li> *@
+@*                         } *@
+@*                     </ul> *@
+@*                 } *@
+@*                 else *@
+@*                 { *@
+@*                     <p class="text-danger">Доступні кімнати "Double" не знайдено.</p> *@
+@*                 } *@
+@*             </div> *@
+@*         </div> *@
+@*     </div> *@
+
+@*     <!-- ЗАПИТ 2: АГРЕГАЦІЯ --> *@
+@*     <div class="col-lg-6 mb-4"> *@
+@*         <div class="card shadow-lg h-100 border-info"> *@
+@*             <div class="card-header bg-info text-white"> *@
+@*                 <h5 class="mb-0">2. Узагальнення даних (Агрегація)</h5> *@
+@*             </div> *@
+@*             <div class="card-body"> *@
+@*                 <p><strong>Операція:</strong> Обчислення загального доходу (успішних оплат) за останні 30 днів.</p> *@
+@*                 <h3 class="text-center mt-3"> *@
+@*                     <span class="badge bg-dark p-3"> *@
+@*                         Дохід: <strong>@((ViewBag.MonthlyRevenue as double?).Value.ToString("N2")) ₴</strong> *@
+@*                     </span> *@
+@*                 </h3> *@
+@*             </div> *@
+@*         </div> *@
+@*     </div> *@
+@* </div> *@
+
+@* <div class="row"> *@
+
+@*     <!-- ЗАПИТ 3: CRUD (Додавання) --> *@
+@*     <div class="col-lg-6 mb-4"> *@
+@*         <div class="card shadow-lg h-100 border-primary"> *@
+@*             <div class="card-header bg-primary text-white"> *@
+@*                 <h5 class="mb-0">3. CRUD (Доповнення)</h5> *@
+@*             </div> *@
+@*             <div class="card-body"> *@
+@*                 <p><strong>Дія:</strong> Додано нового гостя до таблиці `Guests`.</p> *@
+@*                 @if (lastGuest != null) *@
+@*                 { *@
+@*                     <ul class="list-unstyled"> *@
+@*                         <li><strong>ID:</strong> @lastGuest.Id</li> *@
+@*                         <li><strong>Ім'я:</strong> @lastGuest.Name</li> *@
+@*                         <li><strong>Телефон:</strong> @lastGuest.Phone</li> *@
+@*                     </ul> *@
+@*                     <p class="text-success small">Запис успішно додано до бази даних.</p> *@
+@*                 } *@
+@*             </div> *@
+@*         </div> *@
+@*     </div> *@
+
+@*     <!-- ЗАПИТ 4: CRUD (Зміна) --> *@
+@*     <div class="col-lg-6 mb-4"> *@
+@*         <div class="card shadow-lg h-100 border-warning"> *@
+@*             <div class="card-header bg-warning text-dark"> *@
+@*                 <h5 class="mb-0">4. CRUD (Зміна запису)</h5> *@
+@*             </div> *@
+@*             <div class="card-body"> *@
+@*                 <p><strong>Дія:</strong> Змінено пароль користувача з логіном `admin@hotel.com`.</p> *@
+@*                 @if (ViewBag.UpdateStatus) *@
+@*                 { *@
+@*                     <ul class="list-unstyled"> *@
+@*                         <li><strong>Username:</strong> @updatedUser.Username</li> *@
+@*                         <li><strong>Email:</strong> @updatedUser.Email</li> *@
+@*                         <li><strong>Новий Пароль (Hash):</strong> @updatedUser.PasswordHash <span class="text-danger small">(модельна зміна)</span></li> *@
+@*                     </ul> *@
+@*                     <p class="text-success small">Пароль користувача успішно оновлено.</p> *@
+@*                 } *@
+@*                 else *@
+@*                 { *@
+@*                     <p class="text-danger">Користувач не знайдений або оновлення не відбулося.</p> *@
+@*                 } *@
+@*             </div> *@
+@*         </div> *@
+@*     </div> *@
+@* </div> *@
+
+@* <!-- ЗАПИТ 5: JOIN та ПРОЕКЦІЯ --> *@
+@* <div class="card shadow-lg border-secondary mt-4"> *@
+@*     <div class="card-header bg-secondary text-white"> *@
+@*         <h5 class="mb-0">5. Зв'язування та Проекція Даних (JOIN)</h5> *@
+@*     </div> *@
+@*     <div class="card-body"> *@
+@*         <p><strong>Операція:</strong> Вивести всі **активні** бронювання (Status='Confirmed' та CheckOutDate > сьогодні) з деталями кімнати та гостя.</p> *@
+@*         <table class="table table-bordered table-striped"> *@
+@*             <thead class="bg-light"> *@
+@*                 <tr> *@
+@*                     <th>Бронювання ID</th> *@
+@*                     <th>Кімната №</th> *@
+@*                     <th>Тип</th> *@
+@*                     <th>Гість</th> *@
+@*                     <th>Телефон</th> *@
+@*                     <th>Заїзд / Виїзд</th> *@
+@*                 </tr> *@
+@*             </thead> *@
+@*             <tbody> *@
+@*                 @foreach (dynamic booking in activeBookings) *@
+@*                 { *@
+@*                     <tr> *@
+@*                         <td>@booking.BookingId</td> *@
+@*                         <td><strong>@booking.RoomNumber</strong></td> *@
+@*                         <td>@booking.RoomType</td> *@
+@*                         <td>@booking.GuestName</td> *@
+@*                         <td>@booking.GuestPhone</td> *@
+@*                         <td>@booking.CheckIn – @booking.CheckOut</td> *@
+@*                     </tr> *@
+@*                 } *@
+@*             </tbody> *@
+@*         </table> *@
+@*     </div> *@
+@* </div> *@
+
+@* <a asp-controller="Rooms" asp-action="Index" class="btn btn-outline-secondary mt-4">Повернутися до списку кімнат</a> *@
+
+
+@using HotelBooking_2.Models
+
+@{
+    ViewData["Title"] = "Результати SQL/LINQ Запитів";
+    var availableDoubles = ViewBag.AvailableDoubles as List<Room>;
+    var lastGuest = ViewBag.LastGuestAdded as Guest;
+    // ВИПРАВЛЕНО: Використовуємо ApplicationUser
+    var updatedUser = ViewBag.UpdatedUser as ApplicationUser;
+    var activeBookings = ViewBag.ActiveBookings as List<object>;
+}
+
+<h2 class="display-4 text-center mb-5 text-primary">Результати SQL/LINQ Запитів</h2>
+
+<div class="row">
+
+    <!-- ЗАПИТ 1: ФІЛЬТРАЦІЯ -->
+    <div class="col-lg-6 mb-4">
+        <div class="card shadow-lg h-100 border-success">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0">1. Відбір даних за умовою (Фільтрація)</h5>
+            </div>
+            <div class="card-body">
+                <p><strong>Умова:</strong> Знайти всі доступні кімнати типу "Double".</p>
+                @if (availableDoubles != null && availableDoubles.Any())
+                {
+                    <ul class="list-group list-group-flush">
+                        @foreach (var room in availableDoubles)
+                        {
+                            <li class="list-group-item">Кімната №: <strong>@room.RoomNumber</strong> (Ціна: @room.PricePerNight ₴)</li>
+                        }
+                    </ul>
+                }
+                else
+                {
+                    <p class="text-danger">Доступні кімнати "Double" не знайдено.</p>
+                }
+            </div>
+        </div>
+    </div>
+
+    <!-- ЗАПИТ 2: АГРЕГАЦІЯ -->
+    <div class="col-lg-6 mb-4">
+        <div class="card shadow-lg h-100 border-info">
+            <div class="card-header bg-info text-white">
+                <h5 class="mb-0">2. Узагальнення даних (Агрегація)</h5>
+            </div>
+            <div class="card-body">
+                <p><strong>Операція:</strong> Обчислення загального доходу (успішних оплат) за останні 30 днів.</p>
+                <h3 class="text-center mt-3">
+                    <span class="badge bg-dark p-3">
+                        Дохід: <strong>@((ViewBag.MonthlyRevenue as double?).GetValueOrDefault().ToString("N2")) ₴</strong>
+                    </span>
+                </h3>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+
+    <!-- ЗАПИТ 3: CRUD (Додавання) -->
+    <div class="col-lg-6 mb-4">
+        <div class="card shadow-lg h-100 border-primary">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">3. CRUD (Доповнення)</h5>
+            </div>
+            <div class="card-body">
+                <p><strong>Дія:</strong> Додано нового гостя до таблиці `Guests`.</p>
+                @if (lastGuest != null)
+                {
+                    <ul class="list-unstyled">
+                        <li><strong>ID:</strong> @lastGuest.Id</li>
+                        <li><strong>Ім'я:</strong> @lastGuest.Name</li>
+                        <li><strong>Телефон:</strong> @lastGuest.Phone</li>
+                    </ul>
+                    <p class="text-success small">Запис успішно додано до бази даних.</p>
+                }
+            </div>
+        </div>
+    </div>
+
+    <!-- ЗАПИТ 4: CRUD (Зміна) -->
+    <div class="col-lg-6 mb-4">
+        <div class="card shadow-lg h-100 border-warning">
+            <div class="card-header bg-warning text-dark">
+                <h5 class="mb-0">4. CRUD (Зміна запису)</h5>
+            </div>
+            <div class="card-body">
+                <p><strong>Дія:</strong> Оновлення даних користувача `admin@hotel.com`.</p>
+                <!-- ВИПРАВЛЕНО: Додано перевірку на null для updatedUser -->
+                @if (ViewBag.UpdateStatus != null && updatedUser != null)
+                {
+                    <ul class="list-unstyled">
+                        <li><strong>Username:</strong> @updatedUser.UserName</li>
+                        <li><strong>Email:</strong> @updatedUser.Email</li>
+                        <li><strong>ID:</strong> @updatedUser.Id</li>
+                    </ul>
+                    <p class="text-success small">Дані користувача успішно отримано.</p>
+                }
+                else
+                {
+                    <p class="text-danger">Користувач не знайдений або оновлення не відбулося.</p>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ЗАПИТ 5: JOIN та ПРОЕКЦІЯ -->
+<div class="card shadow-lg border-secondary mt-4">
+    <div class="card-header bg-secondary text-white">
+        <h5 class="mb-0">5. Зв'язування та Проекція Даних (JOIN)</h5>
+    </div>
+    <div class="card-body">
+        <p><strong>Операція:</strong> Вивести всі **активні** бронювання (Status='Confirmed' та CheckOutDate > сьогодні) з деталями кімнати та гостя.</p>
+        @if (activeBookings != null && activeBookings.Any())
+        {
+            <table class="table table-bordered table-striped">
+                <thead class="bg-light">
+                    <tr>
+                        <th>Бронювання ID</th>
+                        <th>Кімната №</th>
+                        <th>Тип</th>
+                        <th>Гість</th>
+                        <th>Телефон</th>
+                        <th>Заїзд / Виїзд</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (dynamic booking in activeBookings)
+                    {
+                        <tr>
+                            <td>@booking.BookingId</td>
+                            <td><strong>@booking.RoomNumber</strong></td>
+                            <td>@booking.RoomType</td>
+                            <td>@booking.GuestName</td>
+                            <td>@booking.GuestPhone</td>
+                            <td>@booking.CheckIn – @booking.CheckOut</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+        else
+        {
+            <p class="text-muted">Активних бронювань на даний момент немає.</p>
+        }
+    </div>
+</div>
+
+<a asp-controller="Rooms" asp-action="Index" class="btn btn-outline-secondary mt-4">Повернутися до списку кімнат</a>

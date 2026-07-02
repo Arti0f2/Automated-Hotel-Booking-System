@@ -1,0 +1,71 @@
+﻿@using Microsoft.AspNetCore.Identity
+@using HotelBooking_2.Models
+@model HotelBooking_2.Models.Guest
+
+@inject SignInManager<ApplicationUser> SignInManager
+@inject UserManager<ApplicationUser> UserManager
+
+@{
+    ViewData["Title"] = "Деталі Гостя";
+}
+
+<h1>Деталі Гостя</h1>
+<hr />
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <h4 class="text-info">@Html.DisplayFor(model => model.Name)</h4>
+        <dl class="row mt-3">
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Name)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Name)</dd>
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Phone)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Phone)</dd>
+        </dl>
+    </div>
+</div>
+
+<h4 class="mt-4">Історія Бронювань</h4>
+@if (Model.Bookings != null && Model.Bookings.Any())
+{
+    <table class="table table-sm table-striped border">
+        <thead class="table-light">
+            <tr>
+                <th>ID</th>
+                <th>Заїзд</th>
+                <th>Виїзд</th>
+                <th>Статус</th>
+                <th>Ціна</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var booking in Model.Bookings.OrderByDescending(b => b.CheckInDate))
+            {
+                <tr>
+                    <td>@booking.BookingId</td>
+                    <td>@booking.CheckInDate.ToShortDateString()</td>
+                    <td>@booking.CheckOutDate.ToShortDateString()</td>
+                    <td>@booking.Status</td>
+                    <td>@booking.TotalPrice.ToString("N2") ₴</td>
+                    <td>
+                        <a asp-controller="Bookings" asp-action="Details" asp-route-id="@booking.Id" class="btn btn-sm btn-secondary">Деталі</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <p class="text-muted">Для цього гостя немає зареєстрованих бронювань.</p>
+}
+
+<div class="mt-4">
+    @if (SignInManager.IsSignedIn(User) && User.IsInRole("Admin"))
+    {
+        <a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-info text-white">Редагувати</a>
+        <span>|</span>
+    }
+    <a asp-action="Index" class="btn btn-secondary">Назад до списку</a>
+</div>
+```

@@ -1,0 +1,51 @@
+@using HotelBooking_2.Models
+@model ApplicationUser
+
+@{
+    ViewData["Title"] = "Деталі Користувача";
+}
+
+<h1>Деталі Користувача</h1>
+<hr />
+
+<div>
+    <h4 class="text-info">@Model.UserName</h4>
+    <dl class="row">
+        <dt class="col-sm-3">
+            Логін
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.UserName)
+        </dd>
+        <dt class="col-sm-3">
+            Email
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Email)
+        </dd>
+        <dt class="col-sm-3">
+            Роль
+        </dt>
+        <dd class="col-sm-9">
+            <span class="badge @(Model.Role == "Admin" ? "bg-primary" : "bg-secondary")">
+                @Html.DisplayFor(model => model.Role)
+            </span>
+        </dd>
+        <dt class="col-sm-3">
+            ID
+        </dt>
+        <dd class="col-sm-9 text-muted">
+            @Model.Id
+        </dd>
+    </dl>
+</div>
+
+<div class="mt-4">
+    <a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-info">Редагувати</a> |
+    <a asp-action="Index" class="btn btn-secondary">Назад до списку</a>
+</div>
+
+<div class="mt-4">
+	<a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-info">Редагувати</a> |
+	<a asp-action="Index" class="btn btn-secondary">Назад до списку</a>
+</div>

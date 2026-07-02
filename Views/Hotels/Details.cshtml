@@ -1,0 +1,52 @@
+@using Microsoft.AspNetCore.Identity
+@using HotelBooking_2.Models
+@model HotelBooking_2.Models.Hotel
+
+@inject SignInManager<ApplicationUser> SignInManager
+@inject UserManager<ApplicationUser> UserManager
+
+@{
+    ViewData["Title"] = "Деталі Готелю";
+}
+
+<h1 class="text-primary">Деталі Готелю</h1>
+<hr />
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">
+                @Html.DisplayNameFor(model => model.Name)
+            </dt>
+            <dd class="col-sm-9 fw-bold">
+                @Html.DisplayFor(model => model.Name)
+            </dd>
+            <dt class="col-sm-3">
+                @Html.DisplayNameFor(model => model.Address)
+            </dt>
+            <dd class="col-sm-9">
+                @Html.DisplayFor(model => model.Address)
+            </dd>
+            <dt class="col-sm-3">
+                @Html.DisplayNameFor(model => model.Rating)
+            </dt>
+            <dd class="col-sm-9">
+                @for (int i = 0; i < Model.Rating; i++)
+                {
+                    <i class="bi bi-star-fill text-warning"></i>
+                }
+                <span class="text-muted">(@Model.Rating зірок)</span>
+            </dd>
+        </dl>
+    </div>
+</div>
+
+<div class="mt-4">
+    <!-- Кнопка Редагувати (Тільки для Адміна) -->
+    @if (SignInManager.IsSignedIn(User) && User.IsInRole("Admin"))
+    {
+        <a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-info text-white">Редагувати</a>
+        <span>|</span>
+    }
+    <a asp-action="Index" class="btn btn-secondary">Назад до списку</a>
+</div>

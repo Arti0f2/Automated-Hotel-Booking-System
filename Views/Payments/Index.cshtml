@@ -1,0 +1,73 @@
+﻿@using Microsoft.AspNetCore.Identity
+@using HotelBooking_2.Models
+@model IEnumerable<HotelBooking_2.Models.Payment>
+
+@inject SignInManager<ApplicationUser> SignInManager
+@inject UserManager<ApplicationUser> UserManager
+
+@{
+    ViewData["Title"] = "Управління Оплатами";
+}
+
+<div class="container mt-4">
+    <h1 class="text-primary mb-3">Управління Оплатами</h1>
+    <hr />
+
+    @if (SignInManager.IsSignedIn(User) && User.IsInRole("Admin"))
+    {
+        <p class="mb-4">
+            <a asp-action="Create" class="btn btn-success me-2">
+                <i class="bi bi-cash-stack"></i> Створити нову оплату
+            </a>
+        </p>
+    }
+
+    <table class="table table-hover table-striped border shadow-sm">
+        <thead class="table-dark">
+            <tr>
+                <th>Бронювання</th>
+                <th>Сума</th>
+                <th>Метод</th>
+                <th>Дата</th>
+                <th>Успішно</th>
+                <th>Дії</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@Html.DisplayFor(modelItem => item.Booking.BookingId)</td>
+                    <td>@item.Amount.ToString("N2") ₴</td>
+                    <td>@Html.DisplayFor(modelItem => item.Method)</td>
+                    <td>@item.PaymentDate.ToShortDateString()</td>
+                    <td>
+                        <span class="badge @(item.IsSuccessful ? "bg-success" : "bg-danger")">
+                            @(item.IsSuccessful ? "Так" : "Ні")
+                        </span>
+                    </td>
+                    <td>
+                        @if (SignInManager.IsSignedIn(User) && User.IsInRole("Admin"))
+                        {
+                            <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-info text-white me-1" title="Редагувати">
+                                <i class="bi bi-pencil-square"></i>
+                            </a>
+                        }
+
+                        <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-secondary me-1" title="Деталі">
+                            <i class="bi bi-info-circle-fill"></i>
+                        </a>
+
+                        @if (SignInManager.IsSignedIn(User) && User.IsInRole("Admin"))
+                        {
+                            <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger" title="Видалити">
+                                <i class="bi bi-trash-fill"></i>
+                            </a>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+```

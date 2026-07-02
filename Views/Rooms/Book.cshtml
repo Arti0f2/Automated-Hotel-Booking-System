@@ -1,0 +1,134 @@
+@model HotelBooking_2.Models.RoomBookingViewModel
+
+@{
+    ViewData["Title"] = "Бронювання";
+}
+
+<div class="container mt-5">
+    <div class="row">
+        <!-- Інформація про кімнату -->
+        <div class="col-md-4">
+            <div class="card shadow-sm border-primary">
+                <div class="card-header bg-primary text-white">
+                    <h4 class="mb-0">Кімната №@Model.RoomNumber</h4>
+                </div>
+                <div class="card-body">
+                    <p><strong>Тип:</strong> @Model.RoomType</p>
+                    <p><strong>Ціна за ніч:</strong> <span class="text-success fw-bold">@Model.PricePerNight.ToString("C")</span></p>
+                    <hr />
+                    <div class="alert alert-info">
+                        <small>Введіть дати, щоб побачити загальну суму.</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Форма бронювання -->
+        <div class="col-md-8">
+            <h2 class="mb-4">Оформлення бронювання</h2>
+
+            @if (!ViewData.ModelState.IsValid)
+            {
+                <div class="alert alert-danger">
+                    @Html.ValidationSummary()
+                </div>
+            }
+
+            <form asp-action="Book" method="post">
+                <input type="hidden" asp-for="RoomId" />
+                <input type="hidden" asp-for="RoomNumber" />
+                <input type="hidden" asp-for="RoomType" />
+                <input type="hidden" asp-for="PricePerNight" />
+
+                <div class="row mb-4">
+                    <div class="col-md-6">
+                        <label asp-for="CheckInDate" class="form-label">Дата заїзду</label>
+                        <input asp-for="CheckInDate" class="form-control" />
+                    </div>
+                    <div class="col-md-6">
+                        <label asp-for="CheckOutDate" class="form-label">Дата виїзду</label>
+                        <input asp-for="CheckOutDate" class="form-control" />
+                    </div>
+                </div>
+
+                <h4 class="mb-3">Оплата</h4>
+                <div class="mb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" asp-for="PaymentMethod" value="Cash" id="payCash" checked onclick="toggleCard(false)">
+                        <label class="form-check-label" for="payCash">
+                            Оплата при заселенні (Готівка/Термінал)
+                        </label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" asp-for="PaymentMethod" value="Card" id="payCard" onclick="toggleCard(true)">
+                        <label class="form-check-label" for="payCard">
+                            Онлайн оплата карткою 
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Блок картки -->
+                <div id="cardDetails" style="display:none;" class="card p-3 bg-light mb-4">
+                    <h5>Дані картки</h5>
+                    <div class="row g-3">
+                        <div class="col-12">
+                            <label>Номер картки</label>
+                            <input asp-for="CardNumber" class="form-control" placeholder="0000 0000 0000 0000" />
+                        </div>
+                        <div class="col-md-6">
+                            <label>Власник</label>
+                            <input asp-for="CardHolder" class="form-control" placeholder="IVAN IVANOV" />
+                        </div>
+                        <div class="col-md-3">
+                            <label>Термін</label>
+                            <input asp-for="ExpiryDate" class="form-control" placeholder="MM/YY" />
+                        </div>
+                        <div class="col-md-3">
+                            <label>CVV</label>
+                            <input asp-for="CVV" class="form-control" placeholder="123" />
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <strong>Додаткові послуги</strong>
+                    </div>
+                    <div class="card-body">
+                        <div class="form-check mb-2">
+                            <input asp-for="IncludeBreakfast" class="form-check-input" type="checkbox" />
+                            <label asp-for="IncludeBreakfast" class="form-check-label">
+                                Додати сніданки (15$ / день)
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input asp-for="IncludeTransfer" class="form-check-input" type="checkbox" />
+                            <label asp-for="IncludeTransfer" class="form-check-label">
+                                Трансфер з аеропорту (50$ одноразово)
+                            </label>
+                        </div>
+                        @* <div class="form-check"> *@
+                        @*     <input asp-for="IncludeSpa" class="form-check-input" type="checkbox" /> *@
+                        @*     <label asp-for="IncludeSpa" class="form-check-label"> *@
+                        @*         Доступ в Спа-салон (100$ - одноразово) *@
+                        @*     </label> *@
+                        @* </div> *@
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-success btn-lg w-100">Підтвердити бронювання</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script>
+    function toggleCard(show) {
+        var cardBlock = document.getElementById('cardDetails');
+        if (show) {
+            cardBlock.style.display = 'block';
+        } else {
+            cardBlock.style.display = 'none';
+        }
+    }
+</script>

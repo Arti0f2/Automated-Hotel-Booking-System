@@ -1,0 +1,211 @@
+/* === ЗАГАЛЬНІ НАЛАШТУВАННЯ === */
+:root {
+    --primary-color: #0d6efd;
+    --primary-dark: #0a58ca;
+    --secondary-color: #6c757d;
+    --success-color: #198754;
+    --danger-color: #dc3545;
+    --light-bg: #f8f9fa;
+    --dark-text: #212529;
+    --card-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --card-hover-shadow: 0 10px 15px rgba(0, 0, 0, 0.15);
+}
+
+html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+    background-color: var(--light-bg);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--dark-text);
+}
+
+a {
+    text-decoration: none;
+}
+
+/* === НАВІГАЦІЯ (NAVBAR) === */
+.navbar {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: var(--primary-color) !important;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: #555 !important;
+    transition: color 0.2s;
+}
+
+    .nav-link:hover {
+        color: var(--primary-color) !important;
+    }
+
+/* === КАРТКИ (CARDS) === */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    overflow: hidden;
+    background-color: #fff;
+}
+
+    /* Ефект при наведенні на картку (наприклад, у списку кімнат) */
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--card-hover-shadow);
+    }
+
+.card-header {
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+    font-weight: 600;
+    padding: 1rem 1.5rem;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-footer {
+    background-color: #fff;
+    border-top: 1px solid #eee;
+    padding: 1rem 1.5rem;
+}
+
+/* === КНОПКИ (BUTTONS) === */
+.btn {
+    border-radius: 8px;
+    padding: 0.5rem 1.2rem;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+    .btn-primary:hover {
+        background-color: var(--primary-dark);
+        border-color: var(--primary-dark);
+        box-shadow: 0 4px 8px rgba(13, 110, 253, 0.3);
+    }
+
+.btn-success {
+    background-color: var(--success-color);
+    border: none;
+}
+
+    .btn-success:hover {
+        box-shadow: 0 4px 8px rgba(25, 135, 84, 0.3);
+    }
+
+/* Спеціальні кнопки дій в таблицях */
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+    border-radius: 6px;
+}
+
+/* === ТАБЛИЦІ === */
+.table {
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden; /* Щоб закруглення кутів працювало */
+    box-shadow: var(--card-shadow);
+}
+
+    .table thead {
+        background-color: #343a40;
+        color: #fff;
+    }
+
+        .table thead th {
+            border: none;
+            padding: 1rem;
+            font-weight: 600;
+        }
+
+    .table tbody td {
+        padding: 1rem;
+        vertical-align: middle;
+        border-bottom: 1px solid #f0f0f0;
+    }
+
+.table-hover tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* === СТАТУСИ (BADGES) === */
+.badge {
+    padding: 0.5em 0.8em;
+    border-radius: 6px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.bg-success {
+    background-color: #d1e7dd !important;
+    color: #0f5132;
+}
+
+.bg-danger {
+    background-color: #f8d7da !important;
+    color: #842029;
+}
+
+.bg-warning {
+    background-color: #fff3cd !important;
+    color: #664d03;
+}
+
+/* === ФОРМИ (FORMS) === */
+.form-control, .form-select {
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    border: 1px solid #ced4da;
+    box-shadow: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+    .form-control:focus, .form-select:focus {
+        border-color: var(--primary-color);
+        box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.15);
+    }
+
+.form-label {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    color: #555;
+}
+
+/* === ПОСИЛАННЯ НА ГОЛОВНІЙ (HERO) === */
+.display-4 {
+    font-weight: 700;
+    color: var(--dark-text);
+}
+
+/* Футер */
+.footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    white-space: nowrap;
+    line-height: 60px;
+    background-color: #fff;
+    border-top: 1px solid #eee;
+    color: #777;
+}
