@@ -35,7 +35,7 @@ namespace HotelBooking_2.Service
 
             var totalRevenue = await _context.Payments
                 .Where(p => p.PaymentDate >= thirtyDaysAgo && p.IsSuccessful)
-                .SumAsync(p => p.Amount); // Агрегаційна функція Sum
+                .SumAsync(p => p.Amount); 
 
             return totalRevenue;
         }
