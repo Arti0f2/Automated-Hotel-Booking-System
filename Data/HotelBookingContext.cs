@@ -31,7 +31,7 @@ namespace HotelBooking_2.Data
                 .WithOne(p => p.Booking)
                 .OnDelete(DeleteBehavior.Cascade)
                 .HasForeignKey<Payment>(p => p.BookingId)
-                .IsRequired(false); 
+                .IsRequired(false);
 
 
 
@@ -86,16 +86,16 @@ namespace HotelBooking_2.Data
 
 
             modelBuilder.Entity<Booking>().HasData(
-                new Booking { Id = 1, BookingId = "B001", RoomId = 4, GuestId = 1, PaymentId = 1, TotalPrice = 170.00, Status = "Confirmed", CheckInDate = new DateTime(2025, 10, 23), CheckOutDate = new DateTime(2025, 10, 25) }, // Завершено
-                new Booking { Id = 2, BookingId = "B002", RoomId = 1, GuestId = 2, PaymentId = 2, TotalPrice = 50.00, Status = "Confirmed", CheckInDate = new DateTime(2025, 10, 26), CheckOutDate = new DateTime(2025, 10, 27) }, // Майбутнє
-                new Booking { Id = 3, BookingId = "B003", RoomId = 7, GuestId = 3, PaymentId = 3, TotalPrice = 300.00, Status = "Confirmed", CheckInDate = new DateTime(2025, 10, 22), CheckOutDate = new DateTime(2025, 10, 27) }, // АКТИВНЕ
-                new Booking { Id = 4, BookingId = "B004", RoomId = 3, GuestId = 4, PaymentId = 4, TotalPrice = 85.00, Status = "Confirmed", CheckInDate = new DateTime(2025, 10, 9), CheckOutDate = new DateTime(2025, 10, 10) }, // Завершено
-                new Booking { Id = 5, BookingId = "B005", RoomId = 12, GuestId = 5, PaymentId = 5, TotalPrice = 400.00, Status = "Confirmed", CheckInDate = new DateTime(2025, 10, 24), CheckOutDate = new DateTime(2025, 10, 28) }, // АКТИВНЕ
-                new Booking { Id = 6, BookingId = "B006", RoomId = 9, GuestId = 6, PaymentId = 6, TotalPrice = 100.00, Status = "Cancelled", CheckInDate = new DateTime(2025, 10, 17), CheckOutDate = new DateTime(2025, 10, 19) }, // Скасовано
-                new Booking { Id = 7, BookingId = "B007", RoomId = 10, GuestId = 7, PaymentId = 7, TotalPrice = 85.00, Status = "Confirmed", CheckInDate = new DateTime(2025, 10, 3), CheckOutDate = new DateTime(2025, 10, 4) }, // Завершено
-                new Booking { Id = 8, BookingId = "B008", RoomId = 11, GuestId = 8, PaymentId = 8, TotalPrice = 150.00, Status = "Confirmed", CheckInDate = new DateTime(2025, 10, 30), CheckOutDate = new DateTime(2025, 11, 2) }, // Майбутнє
-                new Booking { Id = 9, BookingId = "B009", RoomId = 5, GuestId = 9, PaymentId = 9, TotalPrice = 200.00, Status = "Confirmed", CheckInDate = new DateTime(2025, 10, 10), CheckOutDate = new DateTime(2025, 10, 12) }, // Завершено
-                new Booking { Id = 10, BookingId = "B010", RoomId = 6, GuestId = 10, PaymentId = 10, TotalPrice = 170.00, Status = "Pending", CheckInDate = new DateTime(2025, 11, 4), CheckOutDate = new DateTime(2025, 11, 5) } // Очікує оплати
+                new Booking { Id = 1, BookingId = "B001", RoomId = 4, GuestId = 1, PaymentId = 1, TotalPrice = 170.00, Status = "Confirmed", CheckInDate = new DateTime(2025, 10, 23), CheckOutDate = new DateTime(2025, 10, 25) }, 
+                new Booking { Id = 2, BookingId = "B002", RoomId = 1, GuestId = 2, PaymentId = 2, TotalPrice = 50.00, Status = "Confirmed", CheckInDate = new DateTime(2025, 10, 26), CheckOutDate = new DateTime(2025, 10, 27) }, 
+                new Booking { Id = 3, BookingId = "B003", RoomId = 7, GuestId = 3, PaymentId = 3, TotalPrice = 300.00, Status = "Confirmed", CheckInDate = new DateTime(2025, 10, 22), CheckOutDate = new DateTime(2025, 10, 27) }, 
+                new Booking { Id = 4, BookingId = "B004", RoomId = 3, GuestId = 4, PaymentId = 4, TotalPrice = 85.00, Status = "Confirmed", CheckInDate = new DateTime(2025, 10, 9), CheckOutDate = new DateTime(2025, 10, 10) }, 
+                new Booking { Id = 5, BookingId = "B005", RoomId = 12, GuestId = 5, PaymentId = 5, TotalPrice = 400.00, Status = "Confirmed", CheckInDate = new DateTime(2025, 10, 24), CheckOutDate = new DateTime(2025, 10, 28) }, 
+                new Booking { Id = 6, BookingId = "B006", RoomId = 9, GuestId = 6, PaymentId = 6, TotalPrice = 100.00, Status = "Cancelled", CheckInDate = new DateTime(2025, 10, 17), CheckOutDate = new DateTime(2025, 10, 19) }, 
+                new Booking { Id = 7, BookingId = "B007", RoomId = 10, GuestId = 7, PaymentId = 7, TotalPrice = 85.00, Status = "Confirmed", CheckInDate = new DateTime(2025, 10, 3), CheckOutDate = new DateTime(2025, 10, 4) }, 
+                new Booking { Id = 8, BookingId = "B008", RoomId = 11, GuestId = 8, PaymentId = 8, TotalPrice = 150.00, Status = "Confirmed", CheckInDate = new DateTime(2025, 10, 30), CheckOutDate = new DateTime(2025, 11, 2) },
+                new Booking { Id = 9, BookingId = "B009", RoomId = 5, GuestId = 9, PaymentId = 9, TotalPrice = 200.00, Status = "Confirmed", CheckInDate = new DateTime(2025, 10, 10), CheckOutDate = new DateTime(2025, 10, 12) }, 
+                new Booking { Id = 10, BookingId = "B010", RoomId = 6, GuestId = 10, PaymentId = 10, TotalPrice = 170.00, Status = "Pending", CheckInDate = new DateTime(2025, 11, 4), CheckOutDate = new DateTime(2025, 11, 5) } 
             );
         }
     }

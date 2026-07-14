@@ -22,7 +22,7 @@ namespace HotelBooking_2.Models
         public double TotalPrice { get; set; }
 
         [Display(Name = "Статус")]
-        public string Status { get; set; } 
+        public string Status { get; set; }
 
 
         public int RoomId { get; set; }
@@ -33,7 +33,7 @@ namespace HotelBooking_2.Models
         public virtual Guest Guest { get; set; }
 
 
-        public int? PaymentId { get; set; } 
+        public int? PaymentId { get; set; }
         public virtual Payment Payment { get; set; }
 
         [Display(Name = "Сніданок включено")]

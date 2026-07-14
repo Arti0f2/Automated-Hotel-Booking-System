@@ -12,7 +12,7 @@ namespace HotelBooking_2.Models
         public double Amount { get; set; }
 
         [Display(Name = "Метод оплати")]
-        public string Method { get; set; } 
+        public string Method { get; set; }
 
         [DataType(DataType.Date)]
         [Display(Name = "Дата платежу")]

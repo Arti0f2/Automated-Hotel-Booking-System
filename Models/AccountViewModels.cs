@@ -17,7 +17,6 @@ namespace HotelBooking_2.Models
         [Display(Name = "Логін")]
         public string Username { get; set; }
 
-
         [Required(ErrorMessage = "Пароль є обов'язковим")]
         [StringLength(100, ErrorMessage = "{0} повинен мати мінімум {2} символів.", MinimumLength = 4)]
         [DataType(DataType.Password)]

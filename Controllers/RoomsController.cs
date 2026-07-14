@@ -376,7 +376,8 @@ namespace HotelBooking_2.Controllers
                 .ToListAsync();
 
 
-            var activeBookings = activeBookingsRaw.Select(b => new {
+            var activeBookings = activeBookingsRaw.Select(b => new
+            {
                 BookingId = b.BookingId,
                 RoomNumber = b.Room.RoomNumber,
                 RoomType = b.Room.Type,

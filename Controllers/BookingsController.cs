@@ -234,7 +234,7 @@ public class BookingsController : Controller
         if (days == 0) days = 1;
 
         booking.TotalPrice -= (15.0 * days);
-        booking.HasBreakfast = false; 
+        booking.HasBreakfast = false;
 
         _context.Update(booking);
         await _context.SaveChangesAsync();

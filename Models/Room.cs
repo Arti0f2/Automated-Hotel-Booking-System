@@ -4,7 +4,7 @@ namespace HotelBooking_2.Models
 {
     public class Room
     {
-        public int Id { get; set; } 
+        public int Id { get; set; }
         public int RoomNumber { get; set; }
         public string Type { get; set; } = string.Empty;
 
@@ -18,7 +18,7 @@ namespace HotelBooking_2.Models
 
         public int HotelId { get; set; }
         [ForeignKey("HotelId")]
-        public Hotel? Hotel { get; set; } 
+        public Hotel? Hotel { get; set; }
 
         public virtual ICollection<Booking> Bookings { get; set; } = new List<Booking>();
     }

@@ -72,7 +72,8 @@ namespace HotelBooking_2.Service
                 .Where(b => b.Status == "Confirmed")
                 .Include(b => b.Room)
                 .Include(b => b.Guest)
-                .Select(b => new                 {
+                .Select(b => new
+                {
                     BookingId = b.BookingId,
                     CheckIn = b.CheckInDate.ToShortDateString(),
                     CheckOut = b.CheckOutDate.ToShortDateString(),

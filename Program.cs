@@ -14,7 +14,8 @@ builder.Services.AddDbContext<HotelBookingContext>(options =>
     options.UseSqlServer(connectionString));
 
 
-builder.Services.AddIdentity<ApplicationUser, IdentityRole<int>>(options => {
+builder.Services.AddIdentity<ApplicationUser, IdentityRole<int>>(options =>
+{
     options.SignIn.RequireConfirmedAccount = false;
     options.Password.RequireDigit = false;
     options.Password.RequireNonAlphanumeric = false;

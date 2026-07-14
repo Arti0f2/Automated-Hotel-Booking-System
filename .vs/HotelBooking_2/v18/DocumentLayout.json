@@ -3,6 +3,22 @@
   "WorkspaceRootPath": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|f:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\hotelbooking\\hotelbooking_2\\models\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|solutionrelative:models\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|f:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\hotelbooking\\hotelbooking_2\\models\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|solutionrelative:models\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|f:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\hotelbooking\\hotelbooking_2\\service\\hotelbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|solutionrelative:service\\hotelbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|f:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\hotelbooking\\hotelbooking_2\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|f:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\hotelbooking\\hotelbooking_2\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -21,14 +37,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|f:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\hotelbooking\\hotelbooking_2\\service\\ihotelbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|solutionrelative:service\\ihotelbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|f:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\hotelbooking\\hotelbooking_2\\service\\hotelbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|solutionrelative:service\\hotelbookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|f:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\hotelbooking\\hotelbooking_2\\models\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|solutionrelative:models\\userviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|f:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\hotelbooking\\hotelbooking_2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -69,10 +77,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|f:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\hotelbooking\\hotelbooking_2\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|solutionrelative:models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|f:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\hotelbooking\\hotelbooking_2\\models\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|solutionrelative:models\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{21F078FF-11BE-473C-91E0-DAED304C0F6B}|HotelBooking_2.csproj|f:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\hotelbooking\\hotelbooking_2\\migrations\\hotelbookingcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -233,24 +237,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 3,
+              "Title": ".gitignore",
+              "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-07-14T08:52:51.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "UserViewModel.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\UserViewModel.cs",
               "RelativeDocumentMoniker": "Models\\UserViewModel.cs",
               "ToolTip": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\UserViewModel.cs",
               "RelativeToolTip": "Models\\UserViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-02T14:15:33.588Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
               "Title": "HotelBookingService.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Service\\HotelBookingService.cs",
               "RelativeDocumentMoniker": "Service\\HotelBookingService.cs",
@@ -263,33 +280,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "IHotelBookingService.cs",
-              "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Service\\IHotelBookingService.cs",
-              "RelativeDocumentMoniker": "Service\\IHotelBookingService.cs",
-              "ToolTip": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Service\\IHotelBookingService.cs",
-              "RelativeToolTip": "Service\\IHotelBookingService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABRAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-02T14:15:33.562Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAADAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-02T14:15:33.56Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "AccessDenied.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Account\\AccessDenied.cshtml",
               "RelativeDocumentMoniker": "Views\\Account\\AccessDenied.cshtml",
@@ -302,7 +293,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "Login.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Account\\Login.cshtml",
               "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
@@ -316,6 +307,45 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "AccountViewModels.cs",
+              "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\AccountViewModels.cs",
+              "RelativeDocumentMoniker": "Models\\AccountViewModels.cs",
+              "ToolTip": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\AccountViewModels.cs",
+              "RelativeToolTip": "Models\\AccountViewModels.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIA0wBYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T14:15:33.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T14:15:33.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IHotelBookingService.cs",
+              "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Service\\IHotelBookingService.cs",
+              "RelativeDocumentMoniker": "Service\\IHotelBookingService.cs",
+              "ToolTip": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Service\\IHotelBookingService.cs",
+              "RelativeToolTip": "Service\\IHotelBookingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T14:15:33.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Register.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Account\\Register.cshtml",
               "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
@@ -328,7 +358,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "User.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\User.cs",
               "RelativeDocumentMoniker": "Models\\User.cs",
@@ -341,7 +371,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "RoomBookingViewModel.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\RoomBookingViewModel.cs",
               "RelativeDocumentMoniker": "Models\\RoomBookingViewModel.cs",
@@ -354,20 +384,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "Room.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\Room.cs",
               "RelativeDocumentMoniker": "Models\\Room.cs",
               "ToolTip": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\Room.cs",
               "RelativeToolTip": "Models\\Room.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBQAAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBQAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-14T08:48:50.863Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "PaymentProcessingViewModel.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\PaymentProcessingViewModel.cs",
               "RelativeDocumentMoniker": "Models\\PaymentProcessingViewModel.cs",
@@ -380,33 +410,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 13,
               "Title": "Payment.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\Payment.cs",
               "RelativeDocumentMoniker": "Models\\Payment.cs",
               "ToolTip": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\Payment.cs",
               "RelativeToolTip": "Models\\Payment.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAkwA4AAAArAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwA4AAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-02T14:15:33.573Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 14,
               "Title": "Hotel.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\Hotel.cs",
               "RelativeDocumentMoniker": "Models\\Hotel.cs",
               "ToolTip": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\Hotel.cs",
               "RelativeToolTip": "Models\\Hotel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-02T14:15:33.577Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 15,
               "Title": "Guest.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\Guest.cs",
               "RelativeDocumentMoniker": "Models\\Guest.cs",
@@ -419,7 +449,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 16,
               "Title": "ErrorViewModel.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\ErrorViewModel.cs",
               "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
@@ -432,20 +462,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 17,
               "Title": "Booking.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\Booking.cs",
               "RelativeDocumentMoniker": "Models\\Booking.cs",
               "ToolTip": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\Booking.cs",
               "RelativeToolTip": "Models\\Booking.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAA0wCMAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAACAAAAAAAAAAAAA0wCMAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-02T14:15:33.53Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 18,
               "Title": "ApplicationUser.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\ApplicationUser.cs",
               "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
@@ -458,20 +488,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "AccountViewModels.cs",
-              "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\AccountViewModels.cs",
-              "RelativeDocumentMoniker": "Models\\AccountViewModels.cs",
-              "ToolTip": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Models\\AccountViewModels.cs",
-              "RelativeToolTip": "Models\\AccountViewModels.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-02T14:15:33.563Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "HotelBookingContextModelSnapshot.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Migrations\\HotelBookingContextModelSnapshot.cs",
               "RelativeDocumentMoniker": "Migrations\\HotelBookingContextModelSnapshot.cs",
@@ -484,7 +501,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "HotelBookingContext.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Data\\HotelBookingContext.cs",
               "RelativeDocumentMoniker": "Data\\HotelBookingContext.cs",
@@ -497,7 +514,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "UsersController.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Controllers\\UsersController.cs",
               "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
@@ -510,20 +527,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "RoomsController.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Controllers\\RoomsController.cs",
               "RelativeDocumentMoniker": "Controllers\\RoomsController.cs",
               "ToolTip": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Controllers\\RoomsController.cs",
               "RelativeToolTip": "Controllers\\RoomsController.cs",
-              "ViewState": "AgIAAJYBAAAAAAAAAAAAAPoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAJcBAAAAAAAAAAAAAPoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-02T14:15:33.527Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "PerformanceController.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Controllers\\PerformanceController.cs",
               "RelativeDocumentMoniker": "Controllers\\PerformanceController.cs",
@@ -536,7 +553,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "PaymentsController.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Controllers\\PaymentsController.cs",
               "RelativeDocumentMoniker": "Controllers\\PaymentsController.cs",
@@ -549,7 +566,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "HotelsController.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Controllers\\HotelsController.cs",
               "RelativeDocumentMoniker": "Controllers\\HotelsController.cs",
@@ -562,33 +579,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 26,
               "Title": "GuestsController.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Controllers\\GuestsController.cs",
               "RelativeDocumentMoniker": "Controllers\\GuestsController.cs",
               "ToolTip": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Controllers\\GuestsController.cs",
               "RelativeToolTip": "Controllers\\GuestsController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI4AAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI4AAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-02T14:15:33.551Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 27,
               "Title": "BookingsController.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Controllers\\BookingsController.cs",
               "RelativeDocumentMoniker": "Controllers\\BookingsController.cs",
               "ToolTip": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Controllers\\BookingsController.cs",
               "RelativeToolTip": "Controllers\\BookingsController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOwAAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOwAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-02T14:15:33.531Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 28,
               "Title": "AccountController.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Controllers\\AccountController.cs",
               "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
@@ -601,7 +618,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 56,
               "Title": "normalize_whitespace.ps1",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\tools\\normalize_whitespace.ps1",
               "RelativeDocumentMoniker": "tools\\normalize_whitespace.ps1",
@@ -614,7 +631,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 29,
               "Title": "plan-remove-non-documentation-comments.md [\u041F\u0440\u0435\u0434\u0432\u0430\u0440\u0438\u0442\u0435\u043B\u044C\u043D\u0430\u044F \u0432\u0435\u0440\u0441\u0438\u044F]",
               "DocumentMoniker": "C:\\Users\\ivasc\\.copilot\\plans\\plan-remove-non-documentation-comments.md",
               "ToolTip": "C:\\Users\\ivasc\\.copilot\\plans\\plan-remove-non-documentation-comments.md [\u041F\u0440\u0435\u0434\u0432\u0430\u0440\u0438\u0442\u0435\u043B\u044C\u043D\u0430\u044F \u0432\u0435\u0440\u0441\u0438\u044F]",
@@ -624,7 +641,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 30,
               "Title": "remove_comments.ps1",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\tools\\remove_comments.ps1",
               "RelativeDocumentMoniker": "tools\\remove_comments.ps1",
@@ -637,7 +654,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 31,
               "Title": "20251027105553_InitialCreate.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Migrations\\20251027105553_InitialCreate.cs",
               "RelativeDocumentMoniker": "Migrations\\20251027105553_InitialCreate.cs",
@@ -650,7 +667,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "Book.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Rooms\\Book.cshtml",
               "RelativeDocumentMoniker": "Views\\Rooms\\Book.cshtml",
@@ -662,7 +679,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 55,
               "Title": "20260228102103_AddBreakfastFlag.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Migrations\\20260228102103_AddBreakfastFlag.cs",
               "RelativeDocumentMoniker": "Migrations\\20260228102103_AddBreakfastFlag.cs",
@@ -674,7 +691,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 34,
               "Title": "Details.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Bookings\\Details.cshtml",
               "RelativeDocumentMoniker": "Views\\Bookings\\Details.cshtml",
@@ -686,7 +703,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 33,
               "Title": "Index.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Bookings\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Bookings\\Index.cshtml",
@@ -698,7 +715,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 35,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Bookings\\Edit.cshtml",
               "RelativeDocumentMoniker": "Views\\Bookings\\Edit.cshtml",
@@ -710,7 +727,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 36,
               "Title": "BookingPriceDecorator.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Patterns\\BookingPriceDecorator.cs",
               "RelativeDocumentMoniker": "Patterns\\BookingPriceDecorator.cs",
@@ -722,7 +739,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 37,
               "Title": "20251119171413_AddIdentitySchema.cs",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Migrations\\20251119171413_AddIdentitySchema.cs",
               "RelativeDocumentMoniker": "Migrations\\20251119171413_AddIdentitySchema.cs",
@@ -734,7 +751,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 38,
               "Title": "Index.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Performance\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Performance\\Index.cshtml",
@@ -746,7 +763,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 39,
               "Title": "site.css",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\wwwroot\\css\\site.css",
               "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
@@ -758,7 +775,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 40,
               "Title": "Pay.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Payments\\Pay.cshtml",
               "RelativeDocumentMoniker": "Views\\Payments\\Pay.cshtml",
@@ -770,7 +787,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 41,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
@@ -782,7 +799,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 42,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Payments\\Delete.cshtml",
               "RelativeDocumentMoniker": "Views\\Payments\\Delete.cshtml",
@@ -794,7 +811,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 43,
               "Title": "Index.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Rooms\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Rooms\\Index.cshtml",
@@ -806,7 +823,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 44,
               "Title": "Create.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Payments\\Create.cshtml",
               "RelativeDocumentMoniker": "Views\\Payments\\Create.cshtml",
@@ -818,7 +835,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 45,
               "Title": "QueryResults.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Rooms\\QueryResults.cshtml",
               "RelativeDocumentMoniker": "Views\\Rooms\\QueryResults.cshtml",
@@ -830,7 +847,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 46,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Bookings\\Delete.cshtml",
               "RelativeDocumentMoniker": "Views\\Bookings\\Delete.cshtml",
@@ -842,7 +859,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 47,
               "Title": "Details.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Payments\\Details.cshtml",
               "RelativeDocumentMoniker": "Views\\Payments\\Details.cshtml",
@@ -854,7 +871,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 48,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Payments\\Edit.cshtml",
               "RelativeDocumentMoniker": "Views\\Payments\\Edit.cshtml",
@@ -866,7 +883,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 49,
               "Title": "Index.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Payments\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Payments\\Index.cshtml",
@@ -878,7 +895,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 50,
               "Title": "Index.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Users\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Users\\Index.cshtml",
@@ -890,7 +907,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 51,
               "Title": "appsettings.json",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
@@ -902,7 +919,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 52,
               "Title": "Create.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Users\\Create.cshtml",
               "RelativeDocumentMoniker": "Views\\Users\\Create.cshtml",
@@ -914,7 +931,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 53,
               "Title": "Create.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Hotels\\Create.cshtml",
               "RelativeDocumentMoniker": "Views\\Hotels\\Create.cshtml",
@@ -926,7 +943,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 54,
               "Title": "Privacy.cshtml",
               "DocumentMoniker": "F:\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\2 \u043A\u0443\u0440\u0441\\1 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043E\u043E\u043F\\\u043B\u0430\u0431\u0438-\u043F\u0440\u043E\u0435\u043A\u0442\\HotelBooking\\HotelBooking_2\\Views\\Home\\Privacy.cshtml",
               "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",

@@ -140,7 +140,7 @@ namespace HotelBooking_2.Controllers
         public async Task<IActionResult> DeleteConfirmed(int id)
         {
             var guest = await _context.Guests
-                .Include(g => g.Bookings) 
+                .Include(g => g.Bookings)
                 .FirstOrDefaultAsync(m => m.Id == id);
 
             if (guest != null)
