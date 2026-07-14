@@ -42,7 +42,7 @@
     public class BreakfastDecorator : BookingPriceDecorator
     {
         private readonly int _days;
-        private readonly double _breakfastPricePerDay = 15.0; // 15$ за день
+        private readonly double _breakfastPricePerDay = 15.0; // $15 per day
 
         public BreakfastDecorator(IBookingPrice bookingPrice, int days) : base(bookingPrice)
         {
@@ -57,7 +57,7 @@
 
     public class TransferDecorator : BookingPriceDecorator
     {
-        private readonly double _transferPrice = 50.0; // Одноразово 50$
+        private readonly double _transferPrice = 50.0; // One-time $50
 
         public TransferDecorator(IBookingPrice bookingPrice) : base(bookingPrice) { }
 

@@ -391,7 +391,7 @@ namespace HotelBooking_2.Controllers
             ViewBag.AvailableDoubles = availableDoubles;
             ViewBag.MonthlyRevenue = (double)monthlyRevenue;
             ViewBag.LastGuestAdded = lastGuest;
-            ViewBag.UpdatedUser = updatedUser; // Тепер це ApplicationUser
+            ViewBag.UpdatedUser = updatedUser; // Now this is ApplicationUser
             ViewBag.UpdateStatus = true;
             ViewBag.ActiveBookings = activeBookings;
 

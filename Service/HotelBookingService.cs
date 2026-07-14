@@ -14,6 +14,10 @@ namespace HotelBooking_2.Service
     {
         private readonly HotelBookingContext _context;
 
+        /// <summary>
+        /// Service that provides booking-related operations.
+        /// Performs queries, aggregations and CRUD operations over the data context.
+        /// </summary>
         public HotelBookingService(HotelBookingContext context)
         {
             _context = context;

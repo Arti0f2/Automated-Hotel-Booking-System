@@ -4,19 +4,63 @@
 
 .vs/
 
-# Скомпилированный код и временные файлы сборки
+# Compiled code and temporary build files
 obj/
 bin/
 
-# Файлы пользовательских настроек Visual Studio
+# Visual Studio User Settings Files
 *.csproj.user
 *.suo
 *.user
 *.userosscache
 *.sln.docstates
 
-# Временные файлы бэкапов (как твой .Backup.tmp)
+# Temporary backup files 
 *.Backup.tmp
 *.tmp
 
 
+## Visual Studio / IDE
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+.vscode/
+.idea/
+
+## Build outputs
+publish/
+
+## NuGet
+packages/
+*.nupkg
+.nuget/
+
+## Logs, temp
+*.log
+logs/
+*.cache
+
+## Databases
+*.mdf
+*.ldf
+*.db
+
+## Generated files
+*.g.cs
+*.GlobalUsings.g.cs
+
+## Static web / node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+## Secrets / local configuration
+appsettings.*.Local.json
+appsettings.*.Secrets.json
+secrets.json
+*.pem
+
+## OS files
+.DS_Store
+Thumbs.db

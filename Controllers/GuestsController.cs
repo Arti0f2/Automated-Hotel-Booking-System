@@ -32,8 +32,7 @@ namespace HotelBooking_2.Controllers
             {
                 return NotFound();
             }
-
-
+            // Include guest bookings for full display
             var guest = await _context.Guests
                 .Include(g => g.Bookings)
                 .FirstOrDefaultAsync(m => m.Id == id);

@@ -4,6 +4,10 @@ namespace HotelBooking_2.Models
 {
     public class RegisterViewModel
     {
+        /// <summary>
+        /// View model for registering a new user.
+        /// Contains main fields: Email, FullName, Username and passwords.
+        /// </summary>
         [Required(ErrorMessage = "Email є обов'язковим")]
         [EmailAddress]
         [Display(Name = "Email")]
@@ -31,6 +35,10 @@ namespace HotelBooking_2.Models
 
     public class LoginViewModel
     {
+        /// <summary>
+        /// View model for user login.
+        /// Used on the authentication page.
+        /// </summary>
         [Required(ErrorMessage = "Введіть логін або Email")]
         [Display(Name = "Логін")]
         public string Username { get; set; }
