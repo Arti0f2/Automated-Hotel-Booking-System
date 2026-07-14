@@ -13,7 +13,7 @@ using Microsoft.AspNetCore.Authorization;
 
 namespace HotelBooking_2.Controllers
 {
-   
+
     [Authorize(Roles = "Admin")]
     public class UsersController : Controller
     {
@@ -26,14 +26,14 @@ namespace HotelBooking_2.Controllers
             _roleManager = roleManager;
         }
 
-        // GET: Users 
+
         public async Task<IActionResult> Index()
         {
-            
+
             return View(await _userManager.Users.ToListAsync());
         }
 
-        // GET: Users/Details/5
+
         public async Task<IActionResult> Details(int id)
         {
             var user = await _userManager.FindByIdAsync(id.ToString());
@@ -43,22 +43,22 @@ namespace HotelBooking_2.Controllers
                 return NotFound();
             }
 
-            
+
             ViewBag.Roles = await _userManager.GetRolesAsync(user);
 
             return View(user);
         }
 
-        // GET: Users/Create
+
         public IActionResult Create()
         {
             return View();
         }
 
-        // POST: Users/Create
+
         [HttpPost]
         [ValidateAntiForgeryToken]
-       
+
         public async Task<IActionResult> Create(User model)
         {
             if (ModelState.IsValid)
@@ -67,16 +67,16 @@ namespace HotelBooking_2.Controllers
                 {
                     UserName = model.Username,
                     Email = model.Email,
-                   
+
                     Role = model.Role
                 };
 
-               
+
                 var result = await _userManager.CreateAsync(user, model.PasswordHash);
 
                 if (result.Succeeded)
                 {
-                    
+
                     if (!string.IsNullOrEmpty(model.Role))
                     {
                         if (await _roleManager.RoleExistsAsync(model.Role))
@@ -95,7 +95,7 @@ namespace HotelBooking_2.Controllers
             return View(model);
         }
 
-        // GET: Users/Edit/5
+
         public async Task<IActionResult> Edit(int id)
         {
             var user = await _userManager.FindByIdAsync(id.ToString());
@@ -103,7 +103,7 @@ namespace HotelBooking_2.Controllers
             {
                 return NotFound();
             }
-           
+
             var model = new User
             {
                 Id = user.Id,
@@ -114,7 +114,7 @@ namespace HotelBooking_2.Controllers
             return View(model);
         }
 
-        // POST: Users/Edit/5
+
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Edit(int id, User model)
@@ -137,14 +137,14 @@ namespace HotelBooking_2.Controllers
 
                 if (result.Succeeded)
                 {
-                   
+
                     if (!string.IsNullOrEmpty(model.PasswordHash))
                     {
                         var token = await _userManager.GeneratePasswordResetTokenAsync(user);
                         await _userManager.ResetPasswordAsync(user, token, model.PasswordHash);
                     }
 
-                   
+
                     return RedirectToAction(nameof(Index));
                 }
 
@@ -156,7 +156,7 @@ namespace HotelBooking_2.Controllers
             return View(model);
         }
 
-        // GET: Users/Delete/5
+
         public async Task<IActionResult> Delete(int id)
         {
             var user = await _userManager.FindByIdAsync(id.ToString());
@@ -168,7 +168,7 @@ namespace HotelBooking_2.Controllers
             return View(user);
         }
 
-        // POST: Users/Delete/5
+
         [HttpPost, ActionName("Delete")]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> DeleteConfirmed(int id)

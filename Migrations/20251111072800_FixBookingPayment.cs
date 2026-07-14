@@ -39,3 +39,4 @@ namespace HotelBooking_2.Migrations
         }
     }
 }
+

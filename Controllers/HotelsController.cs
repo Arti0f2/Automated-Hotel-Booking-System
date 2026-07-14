@@ -1,9 +1,5 @@
-﻿
-
-
-
-using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore; 
+﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 using HotelBooking_2.Data;
 using HotelBooking_2.Models;
 using System.Threading.Tasks;
@@ -20,17 +16,14 @@ namespace HotelBooking_2.Controllers
             _context = context;
         }
 
-        // ======================================================================
-        // 1. READ (Index)
-        // ======================================================================
-        // GET: /Hotels/
+
         public async Task<IActionResult> Index()
         {
 
             return View(await _context.Hotels.ToListAsync());
         }
 
-        // GET: Hotels/Details/5
+
         public async Task<IActionResult> Details(int? id)
         {
             if (id == null)
@@ -50,16 +43,12 @@ namespace HotelBooking_2.Controllers
             return View(hotel);
         }
 
-        // ======================================================================
-        // 2. CREATE 
-        // ======================================================================
-        // GET: Hotels/Create
         public IActionResult Create()
         {
             return View();
         }
 
-        // POST: Hotels/Create
+
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create([Bind("Id,Name,Address,Rating")] Hotel hotel)
@@ -67,16 +56,12 @@ namespace HotelBooking_2.Controllers
             if (ModelState.IsValid)
             {
                 _context.Add(hotel);
-                await _context.SaveChangesAsync(); 
+                await _context.SaveChangesAsync();
                 return RedirectToAction(nameof(Index));
             }
             return View(hotel);
         }
 
-        // ======================================================================
-        // 3. UPDATE 
-        // ======================================================================
-        // GET: Hotels/Edit/5
         public async Task<IActionResult> Edit(int? id)
         {
             if (id == null)
@@ -92,7 +77,7 @@ namespace HotelBooking_2.Controllers
             return View(hotel);
         }
 
-        // POST: Hotels/Edit/5
+
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Edit(int id, [Bind("Id,Name,Address,Rating")] Hotel hotel)
@@ -106,8 +91,8 @@ namespace HotelBooking_2.Controllers
             {
                 try
                 {
-                    _context.Update(hotel); 
-                    await _context.SaveChangesAsync(); 
+                    _context.Update(hotel);
+                    await _context.SaveChangesAsync();
                 }
                 catch (DbUpdateConcurrencyException)
                 {
@@ -125,10 +110,6 @@ namespace HotelBooking_2.Controllers
             return View(hotel);
         }
 
-        // ======================================================================
-        // 4. DELETE 
-        // ======================================================================
-        // GET: Hotels/Delete/5 (Сторінка підтвердження)
         public async Task<IActionResult> Delete(int? id)
         {
             if (id == null)
@@ -147,7 +128,7 @@ namespace HotelBooking_2.Controllers
             return View(hotel);
         }
 
-        // POST: Hotels/Delete/5 (Підтверджена дія видалення)
+
         [HttpPost, ActionName("Delete")]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> DeleteConfirmed(int id)

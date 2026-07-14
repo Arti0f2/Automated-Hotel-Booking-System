@@ -18,9 +18,10 @@ namespace HotelBooking_2.Models
         [Display(Name = "Роль")]
         public string Role { get; set; } = "Standard";
 
-        
+
         [DataType(DataType.Password)]
         [Display(Name = "Пароль")]
         public string? PasswordHash { get; set; }
     }
 }
+

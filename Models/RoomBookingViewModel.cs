@@ -17,7 +17,7 @@ namespace HotelBooking_2.Models
         [DataType(DataType.Date)]
         public DateTime CheckOutDate { get; set; } = DateTime.Today.AddDays(3);
 
-     
+
         ///========================================================================================
         [Display(Name = "Додати сніданки (15$ / день)")]
         public bool IncludeBreakfast { get; set; }
@@ -25,18 +25,19 @@ namespace HotelBooking_2.Models
         [Display(Name = "Додати трансфер з аеропорту (50$ одноразово)")]
         public bool IncludeTransfer { get; set; }
 
-        //[Display(Name = "Спа процедури (100$/раз)")]
-        //public bool IncludeSpa { get; set; }
+
+
 
         ///=========================================================================================
 
         [Required]
-        public string PaymentMethod { get; set; } = "Cash"; 
+        public string PaymentMethod { get; set; } = "Cash";
 
-        
+
         public string? CardNumber { get; set; }
         public string? CardHolder { get; set; }
         public string? ExpiryDate { get; set; }
         public string? CVV { get; set; }
     }
 }
+

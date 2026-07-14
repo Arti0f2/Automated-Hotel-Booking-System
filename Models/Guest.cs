@@ -16,7 +16,8 @@ namespace HotelBooking_2.Models
         [Display(Name = "Телефон")]
         public string Phone { get; set; }
 
-        // Навігаційна властивість (зв'язок 1:M з Booking)
+
         public virtual ICollection<Booking> Bookings { get; set; } = new List<Booking>();
     }
 }
+

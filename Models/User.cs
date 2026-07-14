@@ -20,24 +20,9 @@ namespace HotelBooking_2.Models
 
         public string PasswordHash { get; set; }
 
-        // Роль: "Admin" або "Standard"
+
         public string Role { get; set; } = "Standard";
     }
 
-    //public class ApplicationUser : IdentityUser<int> // Використовуємо int для Id
-    //{
-    //    // Властивості Username та Email вже успадковані від IdentityUser.
-    //    // Ми можемо додати сюди будь-які додаткові властивості, які потрібні для вашого додатку.
-
-    //    // Зберігаємо властивість Role, якщо вона використовується в інших частинах вашого коду 
-    //    // або для міграції, хоча Identity надає вбудовану систему ролей.
-    //    public string Role { get; set; } = "Standard";
-    //}
-
-
-    //public class ApplicationUser : IdentityUser<int>
-    //{
-    //    // Властивість Role, яку використовує UsersController (вирішує CS0117/CS1061)
-    //    public string Role { get; set; } = "Standard";
-    //}
 }
+

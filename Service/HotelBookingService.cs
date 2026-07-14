@@ -19,10 +19,7 @@ namespace HotelBooking_2.Service
             _context = context;
         }
 
-        // ======================================================================
-        // ЗАПИТ 1: ВІДБІР ДАНИХ ЗА УМОВОЮ 
-        // Знайти всі доступні кімнати вказаного типу.
-        // ======================================================================
+
         public async Task<List<Room>> FindAvailableRoomsByTypeAsync(string type)
         {
             return await _context.Rooms
@@ -31,15 +28,11 @@ namespace HotelBooking_2.Service
                 .ToListAsync();
         }
 
-        // ======================================================================
-        // ЗАПИТ 2: УЗАГАЛЬНЕННЯ ДАНИХ (АГРЕГАЦІЯ)
-        // Обчислити загальний дохід  за останні 30 днів.
-        // ======================================================================
         public async Task<double> CalculateMonthlyRevenueAsync()
         {
             var thirtyDaysAgo = DateTime.UtcNow.AddDays(-30);
 
-            
+
             var totalRevenue = await _context.Payments
                 .Where(p => p.PaymentDate >= thirtyDaysAgo && p.IsSuccessful)
                 .SumAsync(p => p.Amount); // Агрегаційна функція Sum
@@ -47,13 +40,9 @@ namespace HotelBooking_2.Service
             return totalRevenue;
         }
 
-        // ======================================================================
-        // ЗАПИТ 3: CRUD (ДОПОВНЕННЯ/ЗМІНА/ВИЛУЧЕННЯ - Доповнення)
-        // Додати нового гостя до таблиці Guest.
-        // ======================================================================
         public async Task AddNewGuestAsync(Guest newGuest)
         {
-            
+
             newGuest.Name = newGuest.Name.Trim();
             newGuest.Phone = newGuest.Phone.Trim();
 
@@ -61,10 +50,6 @@ namespace HotelBooking_2.Service
             await _context.SaveChangesAsync();
         }
 
-        // ======================================================================
-        // ЗАПИТ 4: CRUD (ЗМІНА/ВИЛУЧЕННЯ - Зміна та Відбір за логіном)
-        // Знайти користувача за email (логіном) та змінити його пароль.
-        // ======================================================================
         public async Task<bool> UpdateUserPasswordAsync(string email, string newPasswordHash)
         {
             var user = await _context.Users
@@ -75,18 +60,13 @@ namespace HotelBooking_2.Service
                 return false;
             }
 
-            user.PasswordHash = newPasswordHash; 
+            user.PasswordHash = newPasswordHash;
             await _context.SaveChangesAsync();
             return true;
         }
-
-        // ======================================================================
-        // ЗАПИТ 5: ЗВ'ЯЗУВАННЯ ТА ПРОЕКЦІЯ ДАНИХ 
-        // Вивести список активних бронювань з деталями (Кімната, Гість).
-        // ======================================================================
         public async Task<List<object>> GetActiveBookingsWithDetailsAsync()
         {
-            //var now = DateTime.UtcNow;
+
 
             var activeBookings = await _context.Bookings
                 .Where(b => b.Status == "Confirmed")
@@ -103,8 +83,9 @@ namespace HotelBooking_2.Service
                 })
                 .ToListAsync();
 
-            
+
             return activeBookings.Cast<object>().ToList();
         }
     }
 }
+

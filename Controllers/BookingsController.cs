@@ -7,7 +7,7 @@ using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
-[Authorize] 
+[Authorize]
 public class BookingsController : Controller
 {
     private readonly HotelBookingContext _context;
@@ -29,7 +29,7 @@ public class BookingsController : Controller
 
         if (booking == null) return NotFound();
 
-        
+
         if (!User.IsInRole("Admin"))
         {
             var currentUser = await _userManager.GetUserAsync(User);
@@ -40,18 +40,18 @@ public class BookingsController : Controller
             }
         }
 
-        
+
         if (booking.PaymentId.HasValue)
         {
             TempData["Error"] = "Неможливо скасувати оплачене бронювання. Зверніться до адміністратора.";
             return RedirectToAction(nameof(Index));
         }
 
-        // Скасування
+
         booking.Status = "Cancelled";
         _context.Update(booking);
 
-        // Звільнення кімнати
+
         var room = await _context.Rooms.FindAsync(booking.RoomId);
         if (room != null)
         {
@@ -64,7 +64,7 @@ public class BookingsController : Controller
     }
 
 
-    // GET: Bookings
+
     public async Task<IActionResult> Index()
     {
         var bookingsQuery = _context.Bookings
@@ -72,18 +72,18 @@ public class BookingsController : Controller
             .Include(b => b.Room)
             .AsQueryable();
 
-        
+
         if (User.IsInRole("Admin"))
         {
-           
+
         }
         else
         {
-             
+
             var currentUser = await _userManager.GetUserAsync(User);
             if (currentUser != null)
             {
-                
+
                 string searchName = currentUser.FullName ?? currentUser.UserName;
 
                 bookingsQuery = bookingsQuery.Where(b => b.Guest.Name == searchName);
@@ -101,7 +101,7 @@ public class BookingsController : Controller
         return View(bookings);
     }
 
-    // GET: Bookings/Details/5
+
     public async Task<IActionResult> Details(int? id)
     {
         if (id == null) return NotFound();
@@ -114,7 +114,7 @@ public class BookingsController : Controller
 
         if (booking == null) return NotFound();
 
-        
+
         if (!User.IsInRole("Admin"))
         {
             var currentUser = await _userManager.GetUserAsync(User);
@@ -154,7 +154,7 @@ public class BookingsController : Controller
         return View(booking);
     }
 
-    // GET: Bookings/Edit/5 (Тільки Адмін)
+
     [Authorize(Roles = "Admin")]
     public async Task<IActionResult> Edit(int? id)
     {
@@ -184,7 +184,7 @@ public class BookingsController : Controller
         return View(booking);
     }
 
-    // GET: Bookings/Delete/5 (Тільки Адмін)
+
     [Authorize(Roles = "Admin")]
     public async Task<IActionResult> Delete(int? id)
     {
@@ -215,26 +215,26 @@ public class BookingsController : Controller
         var booking = await _context.Bookings.FindAsync(id);
         if (booking == null) return NotFound();
 
-        // 1. Захист: чи дійсно є сніданок?
+
         if (!booking.HasBreakfast)
         {
             TempData["Error"] = "У цьому бронюванні немає сніданку.";
             return RedirectToAction(nameof(Index));
         }
 
-        // 2. Захист: чи вже була оплата?
+
         if (booking.PaymentId != null)
         {
             TempData["Error"] = "Неможливо змінити послуги: бронювання вже оплачено.";
             return RedirectToAction(nameof(Index));
         }
 
-        // 3. Рахуємо дні і віднімаємо вартість (15$ за кожен день)
+
         int days = (booking.CheckOutDate - booking.CheckInDate).Days;
         if (days == 0) days = 1;
 
         booking.TotalPrice -= (15.0 * days);
-        booking.HasBreakfast = false; // Вимикаємо прапорець, щоб не відняли ще раз
+        booking.HasBreakfast = false; 
 
         _context.Update(booking);
         await _context.SaveChangesAsync();

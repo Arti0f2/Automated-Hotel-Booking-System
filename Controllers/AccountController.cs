@@ -16,26 +16,26 @@ namespace HotelBooking_2.Controllers
             _signInManager = signInManager;
         }
 
-        // GET: /Account/Register
+
         [HttpGet]
         public IActionResult Register()
         {
             return View();
         }
 
-        // POST: /Account/Register
+
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Register(RegisterViewModel model)
         {
             if (ModelState.IsValid)
             {
-                
+
                 var user = new ApplicationUser
                 {
                     UserName = model.Username,
                     Email = model.Email,
-                    FullName = model.FullName, 
+                    FullName = model.FullName,
                     Role = "Standard"
                 };
 
@@ -55,7 +55,7 @@ namespace HotelBooking_2.Controllers
             return View(model);
         }
 
-        // GET: /Account/Login
+
         [HttpGet]
         public IActionResult Login(string returnUrl = null)
         {
@@ -63,7 +63,7 @@ namespace HotelBooking_2.Controllers
             return View();
         }
 
-        // POST: /Account/Login
+
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Login(LoginViewModel model, string returnUrl = null)
@@ -88,7 +88,7 @@ namespace HotelBooking_2.Controllers
             return View(model);
         }
 
-        // POST: /Account/Logout
+
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Logout()
@@ -100,7 +100,7 @@ namespace HotelBooking_2.Controllers
         [HttpGet]
         public IActionResult AccessDenied()
         {
-            return View(); 
+            return View();
         }
     }
 }

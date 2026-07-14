@@ -1,4 +1,4 @@
-namespace HotelBooking_2.Models
+﻿namespace HotelBooking_2.Models
 {
     public class ErrorViewModel
     {
@@ -7,3 +7,4 @@ namespace HotelBooking_2.Models
         public bool ShowRequestId => !string.IsNullOrEmpty(RequestId);
     }
 }
+

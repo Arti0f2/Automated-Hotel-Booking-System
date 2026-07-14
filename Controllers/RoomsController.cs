@@ -30,27 +30,23 @@ namespace HotelBooking_2.Controllers
             _userManager = userManager;
         }
 
-        // ======================================================================
-        // ПУБЛІЧНА ЧАСТИНА
-        // ======================================================================
 
-        // GET: /Rooms
         [AllowAnonymous]
         public async Task<IActionResult> Index()
         {
-            
+
             var allRooms = await _context.Rooms.Include(r => r.Bookings).ToListAsync();
             bool statusChanged = false;
 
             foreach (var room in allRooms)
             {
-                
+
                 bool isOccupiedNow = room.Bookings.Any(b =>
                     b.Status != "Cancelled" &&
                     b.CheckInDate.Date <= DateTime.Today &&
                     b.CheckOutDate.Date > DateTime.Today);
 
-                
+
                 bool shouldBeAvailable = !isOccupiedNow;
                 if (room.IsAvailable != shouldBeAvailable)
                 {
@@ -65,7 +61,7 @@ namespace HotelBooking_2.Controllers
                 await _context.SaveChangesAsync();
             }
 
-            
+
             if (User.Identity.IsAuthenticated)
             {
                 var currentUser = await _userManager.GetUserAsync(User);
@@ -73,11 +69,11 @@ namespace HotelBooking_2.Controllers
                 {
                     string currentName = currentUser.FullName ?? currentUser.UserName;
 
-                    
+
                     var userBookedRoomIds = await _context.Bookings
                         .Where(b => b.Guest.Name == currentName &&
                                     b.Status != "Cancelled" &&
-                                    b.CheckOutDate > DateTime.Today) 
+                                    b.CheckOutDate > DateTime.Today)
                         .Select(b => b.RoomId)
                         .Distinct()
                         .ToListAsync();
@@ -86,12 +82,12 @@ namespace HotelBooking_2.Controllers
                 }
             }
 
-            
+
             var roomsForView = await _context.Rooms.Include(r => r.Hotel).ToListAsync();
             return View(roomsForView);
         }
 
-        // GET: /Rooms/Details/5
+
         [AllowAnonymous]
         public async Task<IActionResult> Details(int? id)
         {
@@ -105,10 +101,6 @@ namespace HotelBooking_2.Controllers
 
             return View(room);
         }
-
-        // ======================================================================
-        // БРОНЮВАННЯ
-        // ======================================================================
 
         [Authorize]
         [HttpGet]
@@ -181,33 +173,26 @@ namespace HotelBooking_2.Controllers
                 var days = (model.CheckOutDate - model.CheckInDate).Days;
                 if (days == 0) days = 1;
 
-                // --- ЗАСТОСУВАННЯ ПАТЕРНУ ДЕКОРАТОР ---
-                // 1. Створюємо базову ціну
+
+
                 IBookingPrice priceCalculator = new BaseRoomPrice((double)model.PricePerNight, days);
 
-                // 2. Якщо обрано сніданок, "обгортаємо" базову ціну декоратором сніданку
+
                 if (model.IncludeBreakfast)
                 {
                     priceCalculator = new BreakfastDecorator(priceCalculator, days);
                 }
 
-                // 3. Якщо обрано трансфер, "обгортаємо" ціну декоратором трансферу
+
                 if (model.IncludeTransfer)
                 {
                     priceCalculator = new TransferDecorator(priceCalculator);
                 }
 
-                //if (model.IncludeSpa)
-                //{
-                //    priceCalculator = new SpaDecorator(priceCalculator);
-                //}
 
-
-                // 4. Отримуємо фінальну вартість з урахуванням усіх декораторів
                 var totalPrice = priceCalculator.GetPrice();
 
 
-                // ---------------------------------------
 
                 var booking = new Booking
                 {
@@ -246,7 +231,7 @@ namespace HotelBooking_2.Controllers
                     await _context.SaveChangesAsync();
                 }
 
-                // Оновлення статусу IsAvailable, якщо бронювання активне прямо зараз
+
                 if (model.CheckInDate <= DateTime.Today && model.CheckOutDate > DateTime.Today)
                 {
                     var room = await _context.Rooms.FindAsync(model.RoomId);
@@ -264,9 +249,6 @@ namespace HotelBooking_2.Controllers
             return View(model);
         }
 
-        // ======================================================================
-        // АДМІН-ЧАСТИНА
-        // ======================================================================
 
         [Authorize(Roles = "Admin")]
         public IActionResult Create()
@@ -367,33 +349,33 @@ namespace HotelBooking_2.Controllers
         [Authorize(Roles = "Admin")]
         public async Task<IActionResult> QueryResults()
         {
-            // 1. Список доступних Double кімнат
+
             var availableDoubles = await _context.Rooms
                 .Where(r => r.Type == "Double" && r.IsAvailable)
                 .ToListAsync();
 
-            // 2. Загальний дохід за 30 днів
+
             var monthlyRevenue = await _context.Payments
                 .Where(p => p.IsSuccessful && p.PaymentDate >= DateTime.Now.AddDays(-30))
                 .SumAsync(p => p.Amount);
 
-            // 3. Останній доданий гість
+
             var lastGuest = await _context.Guests.OrderByDescending(g => g.Id).FirstOrDefaultAsync();
 
-            
+
             const string userEmailToUpdate = "admin@hotel.com";
 
-            // Знаходимо користувача через Set<ApplicationUser>
+
             var updatedUser = await _context.Set<ApplicationUser>().SingleOrDefaultAsync(u => u.Email == userEmailToUpdate);
 
-            // 4. Активні бронювання (для таблиці)
+
             var activeBookingsRaw = await _context.Bookings
                 .Include(b => b.Room)
                 .Include(b => b.Guest)
                 .Where(b => b.Status == "Confirmed" && b.CheckOutDate > DateTime.Now)
                 .ToListAsync();
 
-            // Перетворюємо в список анонімних об'єктів для View
+
             var activeBookings = activeBookingsRaw.Select(b => new {
                 BookingId = b.BookingId,
                 RoomNumber = b.Room.RoomNumber,
@@ -404,7 +386,7 @@ namespace HotelBooking_2.Controllers
                 CheckOut = b.CheckOutDate.ToShortDateString()
             }).ToList<object>();
 
-            // Заповнюємо ViewBag
+
             ViewBag.AvailableDoubles = availableDoubles;
             ViewBag.MonthlyRevenue = (double)monthlyRevenue;
             ViewBag.LastGuestAdded = lastGuest;
@@ -420,5 +402,5 @@ namespace HotelBooking_2.Controllers
             return _context.Rooms.Any(e => e.Id == id);
         }
     }
-    
+
 }

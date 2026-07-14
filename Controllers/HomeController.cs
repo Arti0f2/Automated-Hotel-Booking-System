@@ -1,4 +1,4 @@
-using System.Diagnostics;
+п»їusing System.Diagnostics;
 using HotelBooking_2.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
@@ -16,7 +16,7 @@ namespace HotelBooking_2.Controllers
 
         public IActionResult Index()
         {
-            // Передаємо нову модель для форми входу, щоб уникнути помилок null reference у View
+
             return View(new LoginViewModel());
         }
 
@@ -32,3 +32,4 @@ namespace HotelBooking_2.Controllers
         }
     }
 }
+

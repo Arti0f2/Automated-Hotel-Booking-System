@@ -19,13 +19,13 @@ namespace HotelBooking_2.Controllers
             _context = context;
         }
 
-        // GET: Guests
+
         public async Task<IActionResult> Index()
         {
             return View(await _context.Guests.OrderBy(g => g.Name).ToListAsync());
         }
 
-        // GET: Guests/Details/5
+
         public async Task<IActionResult> Details(int? id)
         {
             if (id == null)
@@ -33,7 +33,7 @@ namespace HotelBooking_2.Controllers
                 return NotFound();
             }
 
-            // Включаємо список бронювань гостя для повного відображення
+
             var guest = await _context.Guests
                 .Include(g => g.Bookings)
                 .FirstOrDefaultAsync(m => m.Id == id);
@@ -46,13 +46,13 @@ namespace HotelBooking_2.Controllers
             return View(guest);
         }
 
-        // GET: Guests/Create
+
         public IActionResult Create()
         {
             return View();
         }
 
-        // POST: Guests/Create
+
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create([Bind("Name,Phone")] Guest guest)
@@ -66,7 +66,7 @@ namespace HotelBooking_2.Controllers
             return View(guest);
         }
 
-        // GET: Guests/Edit/5
+
         public async Task<IActionResult> Edit(int? id)
         {
             if (id == null)
@@ -82,7 +82,7 @@ namespace HotelBooking_2.Controllers
             return View(guest);
         }
 
-        // POST: Guests/Edit/5
+
         [HttpPost]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Edit(int id, [Bind("Id,Name,Phone")] Guest guest)
@@ -115,7 +115,7 @@ namespace HotelBooking_2.Controllers
             return View(guest);
         }
 
-        // GET: Guests/Delete/5
+
         public async Task<IActionResult> Delete(int? id)
         {
             if (id == null)
@@ -134,19 +134,19 @@ namespace HotelBooking_2.Controllers
             return View(guest);
         }
 
-        // POST: Guests/Delete/5
+
         [HttpPost, ActionName("Delete")]
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> DeleteConfirmed(int id)
         {
             var guest = await _context.Guests
-                .Include(g => g.Bookings) // Перевіряємо, чи є пов'язані бронювання
+                .Include(g => g.Bookings) 
                 .FirstOrDefaultAsync(m => m.Id == id);
 
             if (guest != null)
             {
-                // Можливо, тут варто додати перевірку на наявність активних бронювань
-                // і заборонити видалення, якщо такі існують, або видалити їх каскадно (як налаштовано в контексті)
+
+
 
                 _context.Guests.Remove(guest);
                 await _context.SaveChangesAsync();
